@@ -1,0 +1,8 @@
+component,centre,fwhm,area,assignment
+1,1608.724,7.0,0.0,Side chains / aggregated strands
+2,1617.65,8.15,0.082,Side chains / aggregated strands
+3,1631.184,14.89,0.777,beta-sheet
+4,1645.411,12.732,0.362,Random coil
+5,1655.802,13.758,0.573,alpha-helix
+6,1672.0,16.826,0.32,beta-turn
+7,1688.098,10.068,0.091,"beta-sheet (antiparallel, high freq.)"

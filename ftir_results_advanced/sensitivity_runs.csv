@@ -1,0 +1,1729 @@
+run,baseline_order,wide_min,sg_window_cm,center_tol,shape,sample,structure,percent
+0,1,1480.0,9.0,3.0,gaussian,conjugate_r1,Random coil,21.438371560070486
+0,1,1480.0,9.0,3.0,gaussian,conjugate_r1,alpha-helix,19.470266154183356
+0,1,1480.0,9.0,3.0,gaussian,conjugate_r1,beta-sheet,35.916905709790164
+0,1,1480.0,9.0,3.0,gaussian,conjugate_r1,"beta-sheet (antiparallel, high freq.)",7.252905596989475
+0,1,1480.0,9.0,3.0,gaussian,conjugate_r1,beta-turn,15.921550978966515
+0,1,1480.0,9.0,3.0,gaussian,conjugate_r1,helix + coil,40.90863771425384
+0,1,1480.0,9.0,3.0,gaussian,conjugate_r2,Random coil,20.178512194953527
+0,1,1480.0,9.0,3.0,gaussian,conjugate_r2,alpha-helix,17.542829829896025
+0,1,1480.0,9.0,3.0,gaussian,conjugate_r2,beta-sheet,39.822015023580335
+0,1,1480.0,9.0,3.0,gaussian,conjugate_r2,"beta-sheet (antiparallel, high freq.)",6.6003459631917485
+0,1,1480.0,9.0,3.0,gaussian,conjugate_r2,beta-turn,15.856296988378359
+0,1,1480.0,9.0,3.0,gaussian,conjugate_r2,helix + coil,37.72134202484955
+0,1,1480.0,9.0,3.0,gaussian,conjugate_r3,Random coil,22.084685290833875
+0,1,1480.0,9.0,3.0,gaussian,conjugate_r3,alpha-helix,17.666940097019985
+0,1,1480.0,9.0,3.0,gaussian,conjugate_r3,beta-sheet,38.481589205841146
+0,1,1480.0,9.0,3.0,gaussian,conjugate_r3,"beta-sheet (antiparallel, high freq.)",6.8019121075655855
+0,1,1480.0,9.0,3.0,gaussian,conjugate_r3,beta-turn,14.96487329873941
+0,1,1480.0,9.0,3.0,gaussian,conjugate_r3,helix + coil,39.75162538785386
+0,1,1480.0,9.0,3.0,gaussian,native_r1,Random coil,20.52981048015156
+0,1,1480.0,9.0,3.0,gaussian,native_r1,alpha-helix,24.726450049074195
+0,1,1480.0,9.0,3.0,gaussian,native_r1,beta-sheet,33.61103049119531
+0,1,1480.0,9.0,3.0,gaussian,native_r1,"beta-sheet (antiparallel, high freq.)",5.630790785578379
+0,1,1480.0,9.0,3.0,gaussian,native_r1,beta-turn,15.501918194000554
+0,1,1480.0,9.0,3.0,gaussian,native_r1,helix + coil,45.256260529225756
+0,1,1480.0,9.0,3.0,gaussian,native_r2,Random coil,20.224971738969643
+0,1,1480.0,9.0,3.0,gaussian,native_r2,alpha-helix,26.797397061724023
+0,1,1480.0,9.0,3.0,gaussian,native_r2,beta-sheet,32.95924440471445
+0,1,1480.0,9.0,3.0,gaussian,native_r2,"beta-sheet (antiparallel, high freq.)",5.5454321687057275
+0,1,1480.0,9.0,3.0,gaussian,native_r2,beta-turn,14.472954625886139
+0,1,1480.0,9.0,3.0,gaussian,native_r2,helix + coil,47.02236880069367
+0,1,1480.0,9.0,3.0,gaussian,native_r3,Random coil,20.323403979970543
+0,1,1480.0,9.0,3.0,gaussian,native_r3,alpha-helix,25.82012444486902
+0,1,1480.0,9.0,3.0,gaussian,native_r3,beta-sheet,33.05393633852747
+0,1,1480.0,9.0,3.0,gaussian,native_r3,"beta-sheet (antiparallel, high freq.)",5.712004089836275
+0,1,1480.0,9.0,3.0,gaussian,native_r3,beta-turn,15.090531146796684
+0,1,1480.0,9.0,3.0,gaussian,native_r3,helix + coil,46.14352842483956
+1,1,1480.0,9.0,3.0,pseudovoigt,conjugate_r1,Random coil,20.92458044174456
+1,1,1480.0,9.0,3.0,pseudovoigt,conjugate_r1,alpha-helix,18.276485929307817
+1,1,1480.0,9.0,3.0,pseudovoigt,conjugate_r1,beta-sheet,38.590770140204825
+1,1,1480.0,9.0,3.0,pseudovoigt,conjugate_r1,"beta-sheet (antiparallel, high freq.)",6.470455872989882
+1,1,1480.0,9.0,3.0,pseudovoigt,conjugate_r1,beta-turn,15.737707615752921
+1,1,1480.0,9.0,3.0,pseudovoigt,conjugate_r1,helix + coil,39.20106637105238
+1,1,1480.0,9.0,3.0,pseudovoigt,conjugate_r2,Random coil,19.351981086470268
+1,1,1480.0,9.0,3.0,pseudovoigt,conjugate_r2,alpha-helix,16.343502738125938
+1,1,1480.0,9.0,3.0,pseudovoigt,conjugate_r2,beta-sheet,42.696369024402244
+1,1,1480.0,9.0,3.0,pseudovoigt,conjugate_r2,"beta-sheet (antiparallel, high freq.)",5.826284640298203
+1,1,1480.0,9.0,3.0,pseudovoigt,conjugate_r2,beta-turn,15.78186251070336
+1,1,1480.0,9.0,3.0,pseudovoigt,conjugate_r2,helix + coil,35.69548382459621
+1,1,1480.0,9.0,3.0,pseudovoigt,conjugate_r3,Random coil,21.582505836060356
+1,1,1480.0,9.0,3.0,pseudovoigt,conjugate_r3,alpha-helix,16.2797798879426
+1,1,1480.0,9.0,3.0,pseudovoigt,conjugate_r3,beta-sheet,41.361813954217844
+1,1,1480.0,9.0,3.0,pseudovoigt,conjugate_r3,"beta-sheet (antiparallel, high freq.)",6.030351776290514
+1,1,1480.0,9.0,3.0,pseudovoigt,conjugate_r3,beta-turn,14.745548545488687
+1,1,1480.0,9.0,3.0,pseudovoigt,conjugate_r3,helix + coil,37.86228572400296
+1,1,1480.0,9.0,3.0,pseudovoigt,native_r1,Random coil,19.961164267367273
+1,1,1480.0,9.0,3.0,pseudovoigt,native_r1,alpha-helix,24.06152204629785
+1,1,1480.0,9.0,3.0,pseudovoigt,native_r1,beta-sheet,35.94391665400849
+1,1,1480.0,9.0,3.0,pseudovoigt,native_r1,"beta-sheet (antiparallel, high freq.)",4.8615865584753015
+1,1,1480.0,9.0,3.0,pseudovoigt,native_r1,beta-turn,15.17181047385109
+1,1,1480.0,9.0,3.0,pseudovoigt,native_r1,helix + coil,44.02268631366512
+1,1,1480.0,9.0,3.0,pseudovoigt,native_r2,Random coil,19.60654612305217
+1,1,1480.0,9.0,3.0,pseudovoigt,native_r2,alpha-helix,26.34900593990457
+1,1,1480.0,9.0,3.0,pseudovoigt,native_r2,beta-sheet,35.21568329212667
+1,1,1480.0,9.0,3.0,pseudovoigt,native_r2,"beta-sheet (antiparallel, high freq.)",4.832341103465147
+1,1,1480.0,9.0,3.0,pseudovoigt,native_r2,beta-turn,13.996423541451433
+1,1,1480.0,9.0,3.0,pseudovoigt,native_r2,helix + coil,45.95555206295674
+1,1,1480.0,9.0,3.0,pseudovoigt,native_r3,Random coil,19.739537779274592
+1,1,1480.0,9.0,3.0,pseudovoigt,native_r3,alpha-helix,25.286898829857815
+1,1,1480.0,9.0,3.0,pseudovoigt,native_r3,beta-sheet,35.38671339613558
+1,1,1480.0,9.0,3.0,pseudovoigt,native_r3,"beta-sheet (antiparallel, high freq.)",4.944545496743199
+1,1,1480.0,9.0,3.0,pseudovoigt,native_r3,beta-turn,14.642304497988803
+1,1,1480.0,9.0,3.0,pseudovoigt,native_r3,helix + coil,45.0264366091324
+2,1,1480.0,9.0,5.0,gaussian,conjugate_r1,Random coil,21.43836270931775
+2,1,1480.0,9.0,5.0,gaussian,conjugate_r1,alpha-helix,19.470286003753397
+2,1,1480.0,9.0,5.0,gaussian,conjugate_r1,beta-sheet,35.91690072526373
+2,1,1480.0,9.0,5.0,gaussian,conjugate_r1,"beta-sheet (antiparallel, high freq.)",7.252908661228943
+2,1,1480.0,9.0,5.0,gaussian,conjugate_r1,beta-turn,15.921541900436189
+2,1,1480.0,9.0,5.0,gaussian,conjugate_r1,helix + coil,40.908648713071145
+2,1,1480.0,9.0,5.0,gaussian,conjugate_r2,Random coil,20.17850369066761
+2,1,1480.0,9.0,5.0,gaussian,conjugate_r2,alpha-helix,17.542848768692878
+2,1,1480.0,9.0,5.0,gaussian,conjugate_r2,beta-sheet,39.82200970102519
+2,1,1480.0,9.0,5.0,gaussian,conjugate_r2,"beta-sheet (antiparallel, high freq.)",6.6003494993052065
+2,1,1480.0,9.0,5.0,gaussian,conjugate_r2,beta-turn,15.856288340309115
+2,1,1480.0,9.0,5.0,gaussian,conjugate_r2,helix + coil,37.72135245936049
+2,1,1480.0,9.0,5.0,gaussian,conjugate_r3,Random coil,22.084676431183162
+2,1,1480.0,9.0,5.0,gaussian,conjugate_r3,alpha-helix,17.666960152173836
+2,1,1480.0,9.0,5.0,gaussian,conjugate_r3,beta-sheet,38.481580841622915
+2,1,1480.0,9.0,5.0,gaussian,conjugate_r3,"beta-sheet (antiparallel, high freq.)",6.801914892959315
+2,1,1480.0,9.0,5.0,gaussian,conjugate_r3,beta-turn,14.964867682060772
+2,1,1480.0,9.0,5.0,gaussian,conjugate_r3,helix + coil,39.751636583357
+2,1,1480.0,9.0,5.0,gaussian,native_r1,Random coil,20.529799409009573
+2,1,1480.0,9.0,5.0,gaussian,native_r1,alpha-helix,24.726471478384624
+2,1,1480.0,9.0,5.0,gaussian,native_r1,beta-sheet,33.61102653933027
+2,1,1480.0,9.0,5.0,gaussian,native_r1,"beta-sheet (antiparallel, high freq.)",5.6307935440254315
+2,1,1480.0,9.0,5.0,gaussian,native_r1,beta-turn,15.501909029250113
+2,1,1480.0,9.0,5.0,gaussian,native_r1,helix + coil,45.256270887394194
+2,1,1480.0,9.0,5.0,gaussian,native_r2,Random coil,20.224959872269476
+2,1,1480.0,9.0,5.0,gaussian,native_r2,alpha-helix,26.79741898213393
+2,1,1480.0,9.0,5.0,gaussian,native_r2,beta-sheet,32.95924051583697
+2,1,1480.0,9.0,5.0,gaussian,native_r2,"beta-sheet (antiparallel, high freq.)",5.545435266643618
+2,1,1480.0,9.0,5.0,gaussian,native_r2,beta-turn,14.472945363116022
+2,1,1480.0,9.0,5.0,gaussian,native_r2,helix + coil,47.02237885440341
+2,1,1480.0,9.0,5.0,gaussian,native_r3,Random coil,20.32339236078192
+2,1,1480.0,9.0,5.0,gaussian,native_r3,alpha-helix,25.820146296347243
+2,1,1480.0,9.0,5.0,gaussian,native_r3,beta-sheet,33.05393258202741
+2,1,1480.0,9.0,5.0,gaussian,native_r3,"beta-sheet (antiparallel, high freq.)",5.712007006396676
+2,1,1480.0,9.0,5.0,gaussian,native_r3,beta-turn,15.09052175444673
+2,1,1480.0,9.0,5.0,gaussian,native_r3,helix + coil,46.14353865712916
+3,1,1480.0,9.0,5.0,pseudovoigt,conjugate_r1,Random coil,20.924576111036643
+3,1,1480.0,9.0,5.0,pseudovoigt,conjugate_r1,alpha-helix,18.27648978114025
+3,1,1480.0,9.0,5.0,pseudovoigt,conjugate_r1,beta-sheet,38.59077152348076
+3,1,1480.0,9.0,5.0,pseudovoigt,conjugate_r1,"beta-sheet (antiparallel, high freq.)",6.47045659453371
+3,1,1480.0,9.0,5.0,pseudovoigt,conjugate_r1,beta-turn,15.737705989808648
+3,1,1480.0,9.0,5.0,pseudovoigt,conjugate_r1,helix + coil,39.20106589217689
+3,1,1480.0,9.0,5.0,pseudovoigt,conjugate_r2,Random coil,19.35197706559229
+3,1,1480.0,9.0,5.0,pseudovoigt,conjugate_r2,alpha-helix,16.343506349780256
+3,1,1480.0,9.0,5.0,pseudovoigt,conjugate_r2,beta-sheet,42.69637032349126
+3,1,1480.0,9.0,5.0,pseudovoigt,conjugate_r2,"beta-sheet (antiparallel, high freq.)",5.826285354482247
+3,1,1480.0,9.0,5.0,pseudovoigt,conjugate_r2,beta-turn,15.781860906653959
+3,1,1480.0,9.0,5.0,pseudovoigt,conjugate_r2,helix + coil,35.69548341537255
+3,1,1480.0,9.0,5.0,pseudovoigt,conjugate_r3,Random coil,21.582501544393985
+3,1,1480.0,9.0,5.0,pseudovoigt,conjugate_r3,alpha-helix,16.279783737235512
+3,1,1480.0,9.0,5.0,pseudovoigt,conjugate_r3,beta-sheet,41.361815189062476
+3,1,1480.0,9.0,5.0,pseudovoigt,conjugate_r3,"beta-sheet (antiparallel, high freq.)",6.030352447049048
+3,1,1480.0,9.0,5.0,pseudovoigt,conjugate_r3,beta-turn,14.745547082258971
+3,1,1480.0,9.0,5.0,pseudovoigt,conjugate_r3,helix + coil,37.8622852816295
+3,1,1480.0,9.0,5.0,pseudovoigt,native_r1,Random coil,19.961159870416857
+3,1,1480.0,9.0,5.0,pseudovoigt,native_r1,alpha-helix,24.061527696192318
+3,1,1480.0,9.0,5.0,pseudovoigt,native_r1,beta-sheet,35.943926099839274
+3,1,1480.0,9.0,5.0,pseudovoigt,native_r1,"beta-sheet (antiparallel, high freq.)",4.861585982321203
+3,1,1480.0,9.0,5.0,pseudovoigt,native_r1,beta-turn,15.17180035123034
+3,1,1480.0,9.0,5.0,pseudovoigt,native_r1,helix + coil,44.02268756660918
+3,1,1480.0,9.0,5.0,pseudovoigt,native_r2,Random coil,19.606541344661295
+3,1,1480.0,9.0,5.0,pseudovoigt,native_r2,alpha-helix,26.34901001476936
+3,1,1480.0,9.0,5.0,pseudovoigt,native_r2,beta-sheet,35.21568481277248
+3,1,1480.0,9.0,5.0,pseudovoigt,native_r2,"beta-sheet (antiparallel, high freq.)",4.832342449445419
+3,1,1480.0,9.0,5.0,pseudovoigt,native_r2,beta-turn,13.996421378351442
+3,1,1480.0,9.0,5.0,pseudovoigt,native_r2,helix + coil,45.95555135943066
+3,1,1480.0,9.0,5.0,pseudovoigt,native_r3,Random coil,19.73953318602244
+3,1,1480.0,9.0,5.0,pseudovoigt,native_r3,alpha-helix,25.28690296635936
+3,1,1480.0,9.0,5.0,pseudovoigt,native_r3,beta-sheet,35.38671468378175
+3,1,1480.0,9.0,5.0,pseudovoigt,native_r3,"beta-sheet (antiparallel, high freq.)",4.944546013935589
+3,1,1480.0,9.0,5.0,pseudovoigt,native_r3,beta-turn,14.64230314990085
+3,1,1480.0,9.0,5.0,pseudovoigt,native_r3,helix + coil,45.026436152381805
+4,1,1480.0,11.0,3.0,gaussian,conjugate_r1,Random coil,21.43836447021893
+4,1,1480.0,11.0,3.0,gaussian,conjugate_r1,alpha-helix,19.47029102211972
+4,1,1480.0,11.0,3.0,gaussian,conjugate_r1,beta-sheet,35.916895752630474
+4,1,1480.0,11.0,3.0,gaussian,conjugate_r1,"beta-sheet (antiparallel, high freq.)",7.252909693027683
+4,1,1480.0,11.0,3.0,gaussian,conjugate_r1,beta-turn,15.9215390620032
+4,1,1480.0,11.0,3.0,gaussian,conjugate_r1,helix + coil,40.90865549233865
+4,1,1480.0,11.0,3.0,gaussian,conjugate_r2,Random coil,20.17850517487561
+4,1,1480.0,11.0,3.0,gaussian,conjugate_r2,alpha-helix,17.54285359859552
+4,1,1480.0,11.0,3.0,gaussian,conjugate_r2,beta-sheet,39.82200515831036
+4,1,1480.0,11.0,3.0,gaussian,conjugate_r2,"beta-sheet (antiparallel, high freq.)",6.60035069595438
+4,1,1480.0,11.0,3.0,gaussian,conjugate_r2,beta-turn,15.856285372264127
+4,1,1480.0,11.0,3.0,gaussian,conjugate_r2,helix + coil,37.72135877347113
+4,1,1480.0,11.0,3.0,gaussian,conjugate_r3,Random coil,22.08467821409461
+4,1,1480.0,11.0,3.0,gaussian,conjugate_r3,alpha-helix,17.66696490466176
+4,1,1480.0,11.0,3.0,gaussian,conjugate_r3,beta-sheet,38.48157620018987
+4,1,1480.0,11.0,3.0,gaussian,conjugate_r3,"beta-sheet (antiparallel, high freq.)",6.801915692911432
+4,1,1480.0,11.0,3.0,gaussian,conjugate_r3,beta-turn,14.964864988142326
+4,1,1480.0,11.0,3.0,gaussian,conjugate_r3,helix + coil,39.75164311875637
+4,1,1480.0,11.0,3.0,gaussian,native_r1,Random coil,20.52980012726465
+4,1,1480.0,11.0,3.0,gaussian,native_r1,alpha-helix,24.72647711170841
+4,1,1480.0,11.0,3.0,gaussian,native_r1,beta-sheet,33.61102221037827
+4,1,1480.0,11.0,3.0,gaussian,native_r1,"beta-sheet (antiparallel, high freq.)",5.6307944686336695
+4,1,1480.0,11.0,3.0,gaussian,native_r1,beta-turn,15.501906082014989
+4,1,1480.0,11.0,3.0,gaussian,native_r1,helix + coil,45.256277238973055
+4,1,1480.0,11.0,3.0,gaussian,native_r2,Random coil,20.224960302977042
+4,1,1480.0,11.0,3.0,gaussian,native_r2,alpha-helix,26.797424803676087
+4,1,1480.0,11.0,3.0,gaussian,native_r2,beta-sheet,32.959236121880025
+4,1,1480.0,11.0,3.0,gaussian,native_r2,"beta-sheet (antiparallel, high freq.)",5.545436347051422
+4,1,1480.0,11.0,3.0,gaussian,native_r2,beta-turn,14.472942424415441
+4,1,1480.0,11.0,3.0,gaussian,native_r2,helix + coil,47.02238510665313
+4,1,1480.0,11.0,3.0,gaussian,native_r3,Random coil,20.323392788312507
+4,1,1480.0,11.0,3.0,gaussian,native_r3,alpha-helix,25.820152114606632
+4,1,1480.0,11.0,3.0,gaussian,native_r3,beta-sheet,33.05392826353083
+4,1,1480.0,11.0,3.0,gaussian,native_r3,"beta-sheet (antiparallel, high freq.)",5.71200806008811
+4,1,1480.0,11.0,3.0,gaussian,native_r3,beta-turn,15.090518773461918
+4,1,1480.0,11.0,3.0,gaussian,native_r3,helix + coil,46.14354490291914
+5,1,1480.0,11.0,3.0,pseudovoigt,conjugate_r1,Random coil,20.924573238626888
+5,1,1480.0,11.0,3.0,pseudovoigt,conjugate_r1,alpha-helix,18.276491471289177
+5,1,1480.0,11.0,3.0,pseudovoigt,conjugate_r1,beta-sheet,38.590772469147666
+5,1,1480.0,11.0,3.0,pseudovoigt,conjugate_r1,"beta-sheet (antiparallel, high freq.)",6.470457019075813
+5,1,1480.0,11.0,3.0,pseudovoigt,conjugate_r1,beta-turn,15.73770580186045
+5,1,1480.0,11.0,3.0,pseudovoigt,conjugate_r1,helix + coil,39.20106470991607
+5,1,1480.0,11.0,3.0,pseudovoigt,conjugate_r2,Random coil,19.351974187166952
+5,1,1480.0,11.0,3.0,pseudovoigt,conjugate_r2,alpha-helix,16.343508164113896
+5,1,1480.0,11.0,3.0,pseudovoigt,conjugate_r2,beta-sheet,42.69636865597116
+5,1,1480.0,11.0,3.0,pseudovoigt,conjugate_r2,"beta-sheet (antiparallel, high freq.)",5.826286998642749
+5,1,1480.0,11.0,3.0,pseudovoigt,conjugate_r2,beta-turn,15.781861994105224
+5,1,1480.0,11.0,3.0,pseudovoigt,conjugate_r2,helix + coil,35.695482351280845
+5,1,1480.0,11.0,3.0,pseudovoigt,conjugate_r3,Random coil,21.582498619865095
+5,1,1480.0,11.0,3.0,pseudovoigt,conjugate_r3,alpha-helix,16.27978541531057
+5,1,1480.0,11.0,3.0,pseudovoigt,conjugate_r3,beta-sheet,41.36181616621763
+5,1,1480.0,11.0,3.0,pseudovoigt,conjugate_r3,"beta-sheet (antiparallel, high freq.)",6.030353003493545
+5,1,1480.0,11.0,3.0,pseudovoigt,conjugate_r3,beta-turn,14.745546795113162
+5,1,1480.0,11.0,3.0,pseudovoigt,conjugate_r3,helix + coil,37.86228403517566
+5,1,1480.0,11.0,3.0,pseudovoigt,native_r1,Random coil,19.961156968876143
+5,1,1480.0,11.0,3.0,pseudovoigt,native_r1,alpha-helix,24.061529711431113
+5,1,1480.0,11.0,3.0,pseudovoigt,native_r1,beta-sheet,35.943928980337354
+5,1,1480.0,11.0,3.0,pseudovoigt,native_r1,"beta-sheet (antiparallel, high freq.)",4.861586128140341
+5,1,1480.0,11.0,3.0,pseudovoigt,native_r1,beta-turn,15.171798211215062
+5,1,1480.0,11.0,3.0,pseudovoigt,native_r1,helix + coil,44.02268668030726
+5,1,1480.0,11.0,3.0,pseudovoigt,native_r2,Random coil,19.606538133143204
+5,1,1480.0,11.0,3.0,pseudovoigt,native_r2,alpha-helix,26.349011562040452
+5,1,1480.0,11.0,3.0,pseudovoigt,native_r2,beta-sheet,35.21568633180883
+5,1,1480.0,11.0,3.0,pseudovoigt,native_r2,"beta-sheet (antiparallel, high freq.)",4.8323443447779955
+5,1,1480.0,11.0,3.0,pseudovoigt,native_r2,beta-turn,13.99641962822953
+5,1,1480.0,11.0,3.0,pseudovoigt,native_r2,helix + coil,45.955549695183656
+5,1,1480.0,11.0,3.0,pseudovoigt,native_r3,Random coil,19.739530227803762
+5,1,1480.0,11.0,3.0,pseudovoigt,native_r3,alpha-helix,25.286904603401535
+5,1,1480.0,11.0,3.0,pseudovoigt,native_r3,beta-sheet,35.386715633274974
+5,1,1480.0,11.0,3.0,pseudovoigt,native_r3,"beta-sheet (antiparallel, high freq.)",4.944546471260876
+5,1,1480.0,11.0,3.0,pseudovoigt,native_r3,beta-turn,14.642303064258858
+5,1,1480.0,11.0,3.0,pseudovoigt,native_r3,helix + coil,45.02643483120529
+6,1,1480.0,11.0,5.0,gaussian,conjugate_r1,Random coil,21.43836410788259
+6,1,1480.0,11.0,5.0,gaussian,conjugate_r1,alpha-helix,19.470290914042824
+6,1,1480.0,11.0,5.0,gaussian,conjugate_r1,beta-sheet,35.91689616057695
+6,1,1480.0,11.0,5.0,gaussian,conjugate_r1,"beta-sheet (antiparallel, high freq.)",7.2529096721838915
+6,1,1480.0,11.0,5.0,gaussian,conjugate_r1,beta-turn,15.921539145313766
+6,1,1480.0,11.0,5.0,gaussian,conjugate_r1,helix + coil,40.90865502192541
+6,1,1480.0,11.0,5.0,gaussian,conjugate_r2,Random coil,20.17850483708573
+6,1,1480.0,11.0,5.0,gaussian,conjugate_r2,alpha-helix,17.542853506157854
+6,1,1480.0,11.0,5.0,gaussian,conjugate_r2,beta-sheet,39.82200541354742
+6,1,1480.0,11.0,5.0,gaussian,conjugate_r2,"beta-sheet (antiparallel, high freq.)",6.600350713695077
+6,1,1480.0,11.0,5.0,gaussian,conjugate_r2,beta-turn,15.856285529513928
+6,1,1480.0,11.0,5.0,gaussian,conjugate_r2,helix + coil,37.72135834324358
+6,1,1480.0,11.0,5.0,gaussian,conjugate_r3,Random coil,22.084677889574095
+6,1,1480.0,11.0,5.0,gaussian,conjugate_r3,alpha-helix,17.666964778653462
+6,1,1480.0,11.0,5.0,gaussian,conjugate_r3,beta-sheet,38.48157673730548
+6,1,1480.0,11.0,5.0,gaussian,conjugate_r3,"beta-sheet (antiparallel, high freq.)",6.801915621585572
+6,1,1480.0,11.0,5.0,gaussian,conjugate_r3,beta-turn,14.964864972881392
+6,1,1480.0,11.0,5.0,gaussian,conjugate_r3,helix + coil,39.75164266822756
+6,1,1480.0,11.0,5.0,gaussian,native_r1,Random coil,20.529799840107817
+6,1,1480.0,11.0,5.0,gaussian,native_r1,alpha-helix,24.726476956368113
+6,1,1480.0,11.0,5.0,gaussian,native_r1,beta-sheet,33.61102260046609
+6,1,1480.0,11.0,5.0,gaussian,native_r1,"beta-sheet (antiparallel, high freq.)",5.630794446947445
+6,1,1480.0,11.0,5.0,gaussian,native_r1,beta-turn,15.501906156110527
+6,1,1480.0,11.0,5.0,gaussian,native_r1,helix + coil,45.25627679647593
+6,1,1480.0,11.0,5.0,gaussian,native_r2,Random coil,20.224960034513195
+6,1,1480.0,11.0,5.0,gaussian,native_r2,alpha-helix,26.797424657630074
+6,1,1480.0,11.0,5.0,gaussian,native_r2,beta-sheet,32.95923661814466
+6,1,1480.0,11.0,5.0,gaussian,native_r2,"beta-sheet (antiparallel, high freq.)",5.5454362970811095
+6,1,1480.0,11.0,5.0,gaussian,native_r2,beta-turn,14.472942392630955
+6,1,1480.0,11.0,5.0,gaussian,native_r2,helix + coil,47.02238469214327
+6,1,1480.0,11.0,5.0,gaussian,native_r3,Random coil,20.323392526023643
+6,1,1480.0,11.0,5.0,gaussian,native_r3,alpha-helix,25.820151958137124
+6,1,1480.0,11.0,5.0,gaussian,native_r3,beta-sheet,33.05392872358496
+6,1,1480.0,11.0,5.0,gaussian,native_r3,"beta-sheet (antiparallel, high freq.)",5.712008016497966
+6,1,1480.0,11.0,5.0,gaussian,native_r3,beta-turn,15.090518775756314
+6,1,1480.0,11.0,5.0,gaussian,native_r3,helix + coil,46.14354448416077
+7,1,1480.0,11.0,5.0,pseudovoigt,conjugate_r1,Random coil,20.924574017799394
+7,1,1480.0,11.0,5.0,pseudovoigt,conjugate_r1,alpha-helix,18.27649089398988
+7,1,1480.0,11.0,5.0,pseudovoigt,conjugate_r1,beta-sheet,38.590772171414905
+7,1,1480.0,11.0,5.0,pseudovoigt,conjugate_r1,"beta-sheet (antiparallel, high freq.)",6.470456916192554
+7,1,1480.0,11.0,5.0,pseudovoigt,conjugate_r1,beta-turn,15.737706000603264
+7,1,1480.0,11.0,5.0,pseudovoigt,conjugate_r1,helix + coil,39.201064911789274
+7,1,1480.0,11.0,5.0,pseudovoigt,conjugate_r2,Random coil,19.35197491732538
+7,1,1480.0,11.0,5.0,pseudovoigt,conjugate_r2,alpha-helix,16.34350762702189
+7,1,1480.0,11.0,5.0,pseudovoigt,conjugate_r2,beta-sheet,42.69636828882035
+7,1,1480.0,11.0,5.0,pseudovoigt,conjugate_r2,"beta-sheet (antiparallel, high freq.)",5.82628693371944
+7,1,1480.0,11.0,5.0,pseudovoigt,conjugate_r2,beta-turn,15.781862233112934
+7,1,1480.0,11.0,5.0,pseudovoigt,conjugate_r2,helix + coil,35.69548254434727
+7,1,1480.0,11.0,5.0,pseudovoigt,conjugate_r3,Random coil,21.582499382623357
+7,1,1480.0,11.0,5.0,pseudovoigt,conjugate_r3,alpha-helix,16.279784862384464
+7,1,1480.0,11.0,5.0,pseudovoigt,conjugate_r3,beta-sheet,41.361815701995084
+7,1,1480.0,11.0,5.0,pseudovoigt,conjugate_r3,"beta-sheet (antiparallel, high freq.)",6.030352964398561
+7,1,1480.0,11.0,5.0,pseudovoigt,conjugate_r3,beta-turn,14.745547088598517
+7,1,1480.0,11.0,5.0,pseudovoigt,conjugate_r3,helix + coil,37.86228424500782
+7,1,1480.0,11.0,5.0,pseudovoigt,native_r1,Random coil,19.961157744764627
+7,1,1480.0,11.0,5.0,pseudovoigt,native_r1,alpha-helix,24.061528900011382
+7,1,1480.0,11.0,5.0,pseudovoigt,native_r1,beta-sheet,35.94392754593031
+7,1,1480.0,11.0,5.0,pseudovoigt,native_r1,"beta-sheet (antiparallel, high freq.)",4.861586224230757
+7,1,1480.0,11.0,5.0,pseudovoigt,native_r1,beta-turn,15.17179958506293
+7,1,1480.0,11.0,5.0,pseudovoigt,native_r1,helix + coil,44.02268664477601
+7,1,1480.0,11.0,5.0,pseudovoigt,native_r2,Random coil,19.60653897941742
+7,1,1480.0,11.0,5.0,pseudovoigt,native_r2,alpha-helix,26.34901097817856
+7,1,1480.0,11.0,5.0,pseudovoigt,native_r2,beta-sheet,35.215685935114315
+7,1,1480.0,11.0,5.0,pseudovoigt,native_r2,"beta-sheet (antiparallel, high freq.)",4.832344057498788
+7,1,1480.0,11.0,5.0,pseudovoigt,native_r2,beta-turn,13.99642004979091
+7,1,1480.0,11.0,5.0,pseudovoigt,native_r2,helix + coil,45.95554995759598
+7,1,1480.0,11.0,5.0,pseudovoigt,native_r3,Random coil,19.739531026837902
+7,1,1480.0,11.0,5.0,pseudovoigt,native_r3,alpha-helix,25.286903999462226
+7,1,1480.0,11.0,5.0,pseudovoigt,native_r3,beta-sheet,35.38671530115738
+7,1,1480.0,11.0,5.0,pseudovoigt,native_r3,"beta-sheet (antiparallel, high freq.)",4.944546409735081
+7,1,1480.0,11.0,5.0,pseudovoigt,native_r3,beta-turn,14.642303262807415
+7,1,1480.0,11.0,5.0,pseudovoigt,native_r3,helix + coil,45.02643502630013
+8,1,1480.0,13.0,3.0,gaussian,conjugate_r1,Random coil,21.43837281341544
+8,1,1480.0,13.0,3.0,gaussian,conjugate_r1,alpha-helix,19.47029906821314
+8,1,1480.0,13.0,3.0,gaussian,conjugate_r1,beta-sheet,35.9168826533276
+8,1,1480.0,13.0,3.0,gaussian,conjugate_r1,"beta-sheet (antiparallel, high freq.)",7.252911389883592
+8,1,1480.0,13.0,3.0,gaussian,conjugate_r1,beta-turn,15.921534075160233
+8,1,1480.0,13.0,3.0,gaussian,conjugate_r1,helix + coil,40.90867188162858
+8,1,1480.0,13.0,3.0,gaussian,conjugate_r2,Random coil,20.178511978824453
+8,1,1480.0,13.0,3.0,gaussian,conjugate_r2,alpha-helix,17.54286176947878
+8,1,1480.0,13.0,3.0,gaussian,conjugate_r2,beta-sheet,39.82199407086055
+8,1,1480.0,13.0,3.0,gaussian,conjugate_r2,"beta-sheet (antiparallel, high freq.)",6.600352495092531
+8,1,1480.0,13.0,3.0,gaussian,conjugate_r2,beta-turn,15.8562796857437
+8,1,1480.0,13.0,3.0,gaussian,conjugate_r2,helix + coil,37.721373748303236
+8,1,1480.0,13.0,3.0,gaussian,conjugate_r3,Random coil,22.084685723284544
+8,1,1480.0,13.0,3.0,gaussian,conjugate_r3,alpha-helix,17.666973133753054
+8,1,1480.0,13.0,3.0,gaussian,conjugate_r3,beta-sheet,38.48156336530646
+8,1,1480.0,13.0,3.0,gaussian,conjugate_r3,"beta-sheet (antiparallel, high freq.)",6.801917013929803
+8,1,1480.0,13.0,3.0,gaussian,conjugate_r3,beta-turn,14.964860763726136
+8,1,1480.0,13.0,3.0,gaussian,conjugate_r3,helix + coil,39.7516588570376
+8,1,1480.0,13.0,3.0,gaussian,native_r1,Random coil,20.529805674919324
+8,1,1480.0,13.0,3.0,gaussian,native_r1,alpha-helix,24.72648673074878
+8,1,1480.0,13.0,3.0,gaussian,native_r1,beta-sheet,33.611010734821214
+8,1,1480.0,13.0,3.0,gaussian,native_r1,"beta-sheet (antiparallel, high freq.)",5.630796019784798
+8,1,1480.0,13.0,3.0,gaussian,native_r1,beta-turn,15.50190083972588
+8,1,1480.0,13.0,3.0,gaussian,native_r1,helix + coil,45.256292405668106
+8,1,1480.0,13.0,3.0,gaussian,native_r2,Random coil,20.224965182619265
+8,1,1480.0,13.0,3.0,gaussian,native_r2,alpha-helix,26.797434972571274
+8,1,1480.0,13.0,3.0,gaussian,native_r2,beta-sheet,32.95922456494276
+8,1,1480.0,13.0,3.0,gaussian,native_r2,"beta-sheet (antiparallel, high freq.)",5.545438178217047
+8,1,1480.0,13.0,3.0,gaussian,native_r2,beta-turn,14.472937101649658
+8,1,1480.0,13.0,3.0,gaussian,native_r2,helix + coil,47.02240015519054
+8,1,1480.0,13.0,3.0,gaussian,native_r3,Random coil,20.32339751197102
+8,1,1480.0,13.0,3.0,gaussian,native_r3,alpha-helix,25.820162313082555
+8,1,1480.0,13.0,3.0,gaussian,native_r3,beta-sheet,33.053917132244194
+8,1,1480.0,13.0,3.0,gaussian,native_r3,"beta-sheet (antiparallel, high freq.)",5.712009809181922
+8,1,1480.0,13.0,3.0,gaussian,native_r3,beta-turn,15.090513233520301
+8,1,1480.0,13.0,3.0,gaussian,native_r3,helix + coil,46.14355982505357
+9,1,1480.0,13.0,3.0,pseudovoigt,conjugate_r1,Random coil,20.924574102734656
+9,1,1480.0,13.0,3.0,pseudovoigt,conjugate_r1,alpha-helix,18.27649105726441
+9,1,1480.0,13.0,3.0,pseudovoigt,conjugate_r1,beta-sheet,38.59077182767174
+9,1,1480.0,13.0,3.0,pseudovoigt,conjugate_r1,"beta-sheet (antiparallel, high freq.)",6.470456981577182
+9,1,1480.0,13.0,3.0,pseudovoigt,conjugate_r1,beta-turn,15.737706030752033
+9,1,1480.0,13.0,3.0,pseudovoigt,conjugate_r1,helix + coil,39.20106515999906
+9,1,1480.0,13.0,3.0,pseudovoigt,conjugate_r2,Random coil,19.35197506417055
+9,1,1480.0,13.0,3.0,pseudovoigt,conjugate_r2,alpha-helix,16.343507660046864
+9,1,1480.0,13.0,3.0,pseudovoigt,conjugate_r2,beta-sheet,42.69636887118824
+9,1,1480.0,13.0,3.0,pseudovoigt,conjugate_r2,"beta-sheet (antiparallel, high freq.)",5.826286673516098
+9,1,1480.0,13.0,3.0,pseudovoigt,conjugate_r2,beta-turn,15.78186173107825
+9,1,1480.0,13.0,3.0,pseudovoigt,conjugate_r2,helix + coil,35.69548272421741
+9,1,1480.0,13.0,3.0,pseudovoigt,conjugate_r3,Random coil,21.58249949361421
+9,1,1480.0,13.0,3.0,pseudovoigt,conjugate_r3,alpha-helix,16.279784975100476
+9,1,1480.0,13.0,3.0,pseudovoigt,conjugate_r3,beta-sheet,41.36181556831977
+9,1,1480.0,13.0,3.0,pseudovoigt,conjugate_r3,"beta-sheet (antiparallel, high freq.)",6.030352992643079
+9,1,1480.0,13.0,3.0,pseudovoigt,conjugate_r3,beta-turn,14.745546970322456
+9,1,1480.0,13.0,3.0,pseudovoigt,conjugate_r3,helix + coil,37.86228446871469
+9,1,1480.0,13.0,3.0,pseudovoigt,native_r1,Random coil,19.961157812596127
+9,1,1480.0,13.0,3.0,pseudovoigt,native_r1,alpha-helix,24.061529071998166
+9,1,1480.0,13.0,3.0,pseudovoigt,native_r1,beta-sheet,35.9439275347632
+9,1,1480.0,13.0,3.0,pseudovoigt,native_r1,"beta-sheet (antiparallel, high freq.)",4.861586232679775
+9,1,1480.0,13.0,3.0,pseudovoigt,native_r1,beta-turn,15.171799347962732
+9,1,1480.0,13.0,3.0,pseudovoigt,native_r1,helix + coil,44.02268688459429
+9,1,1480.0,13.0,3.0,pseudovoigt,native_r2,Random coil,19.606538986316817
+9,1,1480.0,13.0,3.0,pseudovoigt,native_r2,alpha-helix,26.349011093929178
+9,1,1480.0,13.0,3.0,pseudovoigt,native_r2,beta-sheet,35.215685859817356
+9,1,1480.0,13.0,3.0,pseudovoigt,native_r2,"beta-sheet (antiparallel, high freq.)",4.832344408429557
+9,1,1480.0,13.0,3.0,pseudovoigt,native_r2,beta-turn,13.996419651507082
+9,1,1480.0,13.0,3.0,pseudovoigt,native_r2,helix + coil,45.955550080246
+9,1,1480.0,13.0,3.0,pseudovoigt,native_r3,Random coil,19.739531085969627
+9,1,1480.0,13.0,3.0,pseudovoigt,native_r3,alpha-helix,25.286904129804146
+9,1,1480.0,13.0,3.0,pseudovoigt,native_r3,beta-sheet,35.38671510501544
+9,1,1480.0,13.0,3.0,pseudovoigt,native_r3,"beta-sheet (antiparallel, high freq.)",4.944546463002587
+9,1,1480.0,13.0,3.0,pseudovoigt,native_r3,beta-turn,14.642303216208195
+9,1,1480.0,13.0,3.0,pseudovoigt,native_r3,helix + coil,45.02643521577377
+10,1,1480.0,13.0,5.0,gaussian,conjugate_r1,Random coil,21.43836642699935
+10,1,1480.0,13.0,5.0,gaussian,conjugate_r1,alpha-helix,19.470292775435624
+10,1,1480.0,13.0,5.0,gaussian,conjugate_r1,beta-sheet,35.91689270476065
+10,1,1480.0,13.0,5.0,gaussian,conjugate_r1,"beta-sheet (antiparallel, high freq.)",7.252910058708341
+10,1,1480.0,13.0,5.0,gaussian,conjugate_r1,beta-turn,15.921538034096043
+10,1,1480.0,13.0,5.0,gaussian,conjugate_r1,helix + coil,40.908659202434976
+10,1,1480.0,13.0,5.0,gaussian,conjugate_r2,Random coil,20.178506864823735
+10,1,1480.0,13.0,5.0,gaussian,conjugate_r2,alpha-helix,17.542855337242933
+10,1,1480.0,13.0,5.0,gaussian,conjugate_r2,beta-sheet,39.8220024787579
+10,1,1480.0,13.0,5.0,gaussian,conjugate_r2,"beta-sheet (antiparallel, high freq.)",6.600351109776847
+10,1,1480.0,13.0,5.0,gaussian,conjugate_r2,beta-turn,15.85628420939859
+10,1,1480.0,13.0,5.0,gaussian,conjugate_r2,helix + coil,37.72136220206667
+10,1,1480.0,13.0,5.0,gaussian,conjugate_r3,Random coil,22.08468010640018
+10,1,1480.0,13.0,5.0,gaussian,conjugate_r3,alpha-helix,17.666966590928553
+10,1,1480.0,13.0,5.0,gaussian,conjugate_r3,beta-sheet,38.481573426561184
+10,1,1480.0,13.0,5.0,gaussian,conjugate_r3,"beta-sheet (antiparallel, high freq.)",6.801915926046245
+10,1,1480.0,13.0,5.0,gaussian,conjugate_r3,beta-turn,14.964863950063833
+10,1,1480.0,13.0,5.0,gaussian,conjugate_r3,helix + coil,39.75164669732874
+10,1,1480.0,13.0,5.0,gaussian,native_r1,Random coil,20.52980150739265
+10,1,1480.0,13.0,5.0,gaussian,native_r1,alpha-helix,24.726479173627457
+10,1,1480.0,13.0,5.0,gaussian,native_r1,beta-sheet,33.61101956657291
+10,1,1480.0,13.0,5.0,gaussian,native_r1,"beta-sheet (antiparallel, high freq.)",5.630794791849442
+10,1,1480.0,13.0,5.0,gaussian,native_r1,beta-turn,15.501904960557562
+10,1,1480.0,13.0,5.0,gaussian,native_r1,helix + coil,45.25628068102011
+10,1,1480.0,13.0,5.0,gaussian,native_r2,Random coil,20.22496154419278
+10,1,1480.0,13.0,5.0,gaussian,native_r2,alpha-helix,26.797426968735863
+10,1,1480.0,13.0,5.0,gaussian,native_r2,beta-sheet,32.95923343600658
+10,1,1480.0,13.0,5.0,gaussian,native_r2,"beta-sheet (antiparallel, high freq.)",5.545436741555824
+10,1,1480.0,13.0,5.0,gaussian,native_r2,beta-turn,14.472941309508961
+10,1,1480.0,13.0,5.0,gaussian,native_r2,helix + coil,47.02238851292864
+10,1,1480.0,13.0,5.0,gaussian,native_r3,Random coil,20.323394007184106
+10,1,1480.0,13.0,5.0,gaussian,native_r3,alpha-helix,25.82015429823097
+10,1,1480.0,13.0,5.0,gaussian,native_r3,beta-sheet,33.05392573650713
+10,1,1480.0,13.0,5.0,gaussian,native_r3,"beta-sheet (antiparallel, high freq.)",5.7120084214614675
+10,1,1480.0,13.0,5.0,gaussian,native_r3,beta-turn,15.090517536616321
+10,1,1480.0,13.0,5.0,gaussian,native_r3,helix + coil,46.14354830541508
+11,1,1480.0,13.0,5.0,pseudovoigt,conjugate_r1,Random coil,20.92457362281341
+11,1,1480.0,13.0,5.0,pseudovoigt,conjugate_r1,alpha-helix,18.276491487602794
+11,1,1480.0,13.0,5.0,pseudovoigt,conjugate_r1,beta-sheet,38.590772110422584
+11,1,1480.0,13.0,5.0,pseudovoigt,conjugate_r1,"beta-sheet (antiparallel, high freq.)",6.470456988484067
+11,1,1480.0,13.0,5.0,pseudovoigt,conjugate_r1,beta-turn,15.737705790677134
+11,1,1480.0,13.0,5.0,pseudovoigt,conjugate_r1,helix + coil,39.2010651104162
+11,1,1480.0,13.0,5.0,pseudovoigt,conjugate_r2,Random coil,19.351974586024458
+11,1,1480.0,13.0,5.0,pseudovoigt,conjugate_r2,alpha-helix,16.343508126186148
+11,1,1480.0,13.0,5.0,pseudovoigt,conjugate_r2,beta-sheet,42.696368799904114
+11,1,1480.0,13.0,5.0,pseudovoigt,conjugate_r2,"beta-sheet (antiparallel, high freq.)",5.8262867566111165
+11,1,1480.0,13.0,5.0,pseudovoigt,conjugate_r2,beta-turn,15.781861731274148
+11,1,1480.0,13.0,5.0,pseudovoigt,conjugate_r2,helix + coil,35.695482712210605
+11,1,1480.0,13.0,5.0,pseudovoigt,conjugate_r3,Random coil,21.58249903242926
+11,1,1480.0,13.0,5.0,pseudovoigt,conjugate_r3,alpha-helix,16.279785397228103
+11,1,1480.0,13.0,5.0,pseudovoigt,conjugate_r3,beta-sheet,41.36181581978397
+11,1,1480.0,13.0,5.0,pseudovoigt,conjugate_r3,"beta-sheet (antiparallel, high freq.)",6.030352958674293
+11,1,1480.0,13.0,5.0,pseudovoigt,conjugate_r3,beta-turn,14.745546791884367
+11,1,1480.0,13.0,5.0,pseudovoigt,conjugate_r3,helix + coil,37.862284429657365
+11,1,1480.0,13.0,5.0,pseudovoigt,native_r1,Random coil,19.96115730019556
+11,1,1480.0,13.0,5.0,pseudovoigt,native_r1,alpha-helix,24.06152938419512
+11,1,1480.0,13.0,5.0,pseudovoigt,native_r1,beta-sheet,35.94392675203362
+11,1,1480.0,13.0,5.0,pseudovoigt,native_r1,"beta-sheet (antiparallel, high freq.)",4.861586372939751
+11,1,1480.0,13.0,5.0,pseudovoigt,native_r1,beta-turn,15.171800190635967
+11,1,1480.0,13.0,5.0,pseudovoigt,native_r1,helix + coil,44.02268668439068
+11,1,1480.0,13.0,5.0,pseudovoigt,native_r2,Random coil,19.60653851865443
+11,1,1480.0,13.0,5.0,pseudovoigt,native_r2,alpha-helix,26.34901163969965
+11,1,1480.0,13.0,5.0,pseudovoigt,native_r2,beta-sheet,35.21568602644441
+11,1,1480.0,13.0,5.0,pseudovoigt,native_r2,"beta-sheet (antiparallel, high freq.)",4.832344164198153
+11,1,1480.0,13.0,5.0,pseudovoigt,native_r2,beta-turn,13.99641965100338
+11,1,1480.0,13.0,5.0,pseudovoigt,native_r2,helix + coil,45.95555015835408
+11,1,1480.0,13.0,5.0,pseudovoigt,native_r3,Random coil,19.73953058886815
+11,1,1480.0,13.0,5.0,pseudovoigt,native_r3,alpha-helix,25.28690465507627
+11,1,1480.0,13.0,5.0,pseudovoigt,native_r3,beta-sheet,35.38671535069438
+11,1,1480.0,13.0,5.0,pseudovoigt,native_r3,"beta-sheet (antiparallel, high freq.)",4.944546438625198
+11,1,1480.0,13.0,5.0,pseudovoigt,native_r3,beta-turn,14.642302966736
+11,1,1480.0,13.0,5.0,pseudovoigt,native_r3,helix + coil,45.02643524394442
+12,1,1500.0,9.0,3.0,gaussian,conjugate_r1,Random coil,21.60425528941852
+12,1,1500.0,9.0,3.0,gaussian,conjugate_r1,alpha-helix,19.3656843032078
+12,1,1500.0,9.0,3.0,gaussian,conjugate_r1,beta-sheet,35.81325047005833
+12,1,1500.0,9.0,3.0,gaussian,conjugate_r1,"beta-sheet (antiparallel, high freq.)",7.28242638964365
+12,1,1500.0,9.0,3.0,gaussian,conjugate_r1,beta-turn,15.9343835476717
+12,1,1500.0,9.0,3.0,gaussian,conjugate_r1,helix + coil,40.96993959262632
+12,1,1500.0,9.0,3.0,gaussian,conjugate_r2,Random coil,20.340137385778224
+12,1,1500.0,9.0,3.0,gaussian,conjugate_r2,alpha-helix,17.442333452722696
+12,1,1500.0,9.0,3.0,gaussian,conjugate_r2,beta-sheet,39.733615592101756
+12,1,1500.0,9.0,3.0,gaussian,conjugate_r2,"beta-sheet (antiparallel, high freq.)",6.625499145360108
+12,1,1500.0,9.0,3.0,gaussian,conjugate_r2,beta-turn,15.858414424037207
+12,1,1500.0,9.0,3.0,gaussian,conjugate_r2,helix + coil,37.78247083850092
+12,1,1500.0,9.0,3.0,gaussian,conjugate_r3,Random coil,22.277447799254233
+12,1,1500.0,9.0,3.0,gaussian,conjugate_r3,alpha-helix,17.53471880982592
+12,1,1500.0,9.0,3.0,gaussian,conjugate_r3,beta-sheet,38.53788311797703
+12,1,1500.0,9.0,3.0,gaussian,conjugate_r3,"beta-sheet (antiparallel, high freq.)",6.779031786954207
+12,1,1500.0,9.0,3.0,gaussian,conjugate_r3,beta-turn,14.870918485988616
+12,1,1500.0,9.0,3.0,gaussian,conjugate_r3,helix + coil,39.81216660908015
+12,1,1500.0,9.0,3.0,gaussian,native_r1,Random coil,20.69492003108241
+12,1,1500.0,9.0,3.0,gaussian,native_r1,alpha-helix,24.59613225465237
+12,1,1500.0,9.0,3.0,gaussian,native_r1,beta-sheet,33.436907372846726
+12,1,1500.0,9.0,3.0,gaussian,native_r1,"beta-sheet (antiparallel, high freq.)",5.6974925493876984
+12,1,1500.0,9.0,3.0,gaussian,native_r1,beta-turn,15.574547792030788
+12,1,1500.0,9.0,3.0,gaussian,native_r1,helix + coil,45.29105228573478
+12,1,1500.0,9.0,3.0,gaussian,native_r2,Random coil,20.396499685808706
+12,1,1500.0,9.0,3.0,gaussian,native_r2,alpha-helix,26.646310650603738
+12,1,1500.0,9.0,3.0,gaussian,native_r2,beta-sheet,32.77834297753635
+12,1,1500.0,9.0,3.0,gaussian,native_r2,"beta-sheet (antiparallel, high freq.)",5.617027548848356
+12,1,1500.0,9.0,3.0,gaussian,native_r2,beta-turn,14.561819137202862
+12,1,1500.0,9.0,3.0,gaussian,native_r2,helix + coil,47.042810336412444
+12,1,1500.0,9.0,3.0,gaussian,native_r3,Random coil,20.493365373217458
+12,1,1500.0,9.0,3.0,gaussian,native_r3,alpha-helix,25.682520124044274
+12,1,1500.0,9.0,3.0,gaussian,native_r3,beta-sheet,32.89691996162088
+12,1,1500.0,9.0,3.0,gaussian,native_r3,"beta-sheet (antiparallel, high freq.)",5.772954320486203
+12,1,1500.0,9.0,3.0,gaussian,native_r3,beta-turn,15.154240220631161
+12,1,1500.0,9.0,3.0,gaussian,native_r3,helix + coil,46.17588549726173
+13,1,1500.0,9.0,3.0,pseudovoigt,conjugate_r1,Random coil,20.95076232165786
+13,1,1500.0,9.0,3.0,pseudovoigt,conjugate_r1,alpha-helix,18.282557425186496
+13,1,1500.0,9.0,3.0,pseudovoigt,conjugate_r1,beta-sheet,37.792197636165476
+13,1,1500.0,9.0,3.0,pseudovoigt,conjugate_r1,"beta-sheet (antiparallel, high freq.)",6.849985691253672
+13,1,1500.0,9.0,3.0,pseudovoigt,conjugate_r1,beta-turn,16.12449692573648
+13,1,1500.0,9.0,3.0,pseudovoigt,conjugate_r1,helix + coil,39.23331974684436
+13,1,1500.0,9.0,3.0,pseudovoigt,conjugate_r2,Random coil,19.40440271576894
+13,1,1500.0,9.0,3.0,pseudovoigt,conjugate_r2,alpha-helix,16.385273006493232
+13,1,1500.0,9.0,3.0,pseudovoigt,conjugate_r2,beta-sheet,41.837370978633636
+13,1,1500.0,9.0,3.0,pseudovoigt,conjugate_r2,"beta-sheet (antiparallel, high freq.)",6.2187384765274665
+13,1,1500.0,9.0,3.0,pseudovoigt,conjugate_r2,beta-turn,16.154214822576726
+13,1,1500.0,9.0,3.0,pseudovoigt,conjugate_r2,helix + coil,35.789675722262174
+13,1,1500.0,9.0,3.0,pseudovoigt,conjugate_r3,Random coil,21.571258077275616
+13,1,1500.0,9.0,3.0,pseudovoigt,conjugate_r3,alpha-helix,16.34358520139915
+13,1,1500.0,9.0,3.0,pseudovoigt,conjugate_r3,beta-sheet,40.44948523378074
+13,1,1500.0,9.0,3.0,pseudovoigt,conjugate_r3,"beta-sheet (antiparallel, high freq.)",6.439030675252177
+13,1,1500.0,9.0,3.0,pseudovoigt,conjugate_r3,beta-turn,15.196640812292294
+13,1,1500.0,9.0,3.0,pseudovoigt,conjugate_r3,helix + coil,37.914843278674766
+13,1,1500.0,9.0,3.0,pseudovoigt,native_r1,Random coil,19.99502487207976
+13,1,1500.0,9.0,3.0,pseudovoigt,native_r1,alpha-helix,23.885774749532494
+13,1,1500.0,9.0,3.0,pseudovoigt,native_r1,beta-sheet,35.226160111206816
+13,1,1500.0,9.0,3.0,pseudovoigt,native_r1,"beta-sheet (antiparallel, high freq.)",5.291864416489641
+13,1,1500.0,9.0,3.0,pseudovoigt,native_r1,beta-turn,15.601175850691282
+13,1,1500.0,9.0,3.0,pseudovoigt,native_r1,helix + coil,43.880799621612255
+13,1,1500.0,9.0,3.0,pseudovoigt,native_r2,Random coil,19.650902766391294
+13,1,1500.0,9.0,3.0,pseudovoigt,native_r2,alpha-helix,26.105789679233013
+13,1,1500.0,9.0,3.0,pseudovoigt,native_r2,beta-sheet,34.53908588411751
+13,1,1500.0,9.0,3.0,pseudovoigt,native_r2,"beta-sheet (antiparallel, high freq.)",5.2506041759334146
+13,1,1500.0,9.0,3.0,pseudovoigt,native_r2,beta-turn,14.453617494324753
+13,1,1500.0,9.0,3.0,pseudovoigt,native_r2,helix + coil,45.75669244562431
+13,1,1500.0,9.0,3.0,pseudovoigt,native_r3,Random coil,19.771194881648192
+13,1,1500.0,9.0,3.0,pseudovoigt,native_r3,alpha-helix,25.059231039886274
+13,1,1500.0,9.0,3.0,pseudovoigt,native_r3,beta-sheet,34.654607708957364
+13,1,1500.0,9.0,3.0,pseudovoigt,native_r3,"beta-sheet (antiparallel, high freq.)",5.389468773489113
+13,1,1500.0,9.0,3.0,pseudovoigt,native_r3,beta-turn,15.12549759601906
+13,1,1500.0,9.0,3.0,pseudovoigt,native_r3,helix + coil,44.83042592153447
+14,1,1500.0,9.0,5.0,gaussian,conjugate_r1,Random coil,21.604251663934857
+14,1,1500.0,9.0,5.0,gaussian,conjugate_r1,alpha-helix,19.36568859202022
+14,1,1500.0,9.0,5.0,gaussian,conjugate_r1,beta-sheet,35.813251282937586
+14,1,1500.0,9.0,5.0,gaussian,conjugate_r1,"beta-sheet (antiparallel, high freq.)",7.28242675570024
+14,1,1500.0,9.0,5.0,gaussian,conjugate_r1,beta-turn,15.934381705407104
+14,1,1500.0,9.0,5.0,gaussian,conjugate_r1,helix + coil,40.96994025595508
+14,1,1500.0,9.0,5.0,gaussian,conjugate_r2,Random coil,20.34013390134774
+14,1,1500.0,9.0,5.0,gaussian,conjugate_r2,alpha-helix,17.442337626677823
+14,1,1500.0,9.0,5.0,gaussian,conjugate_r2,beta-sheet,39.73361608859147
+14,1,1500.0,9.0,5.0,gaussian,conjugate_r2,"beta-sheet (antiparallel, high freq.)",6.6254994772535545
+14,1,1500.0,9.0,5.0,gaussian,conjugate_r2,beta-turn,15.858412906129411
+14,1,1500.0,9.0,5.0,gaussian,conjugate_r2,helix + coil,37.78247152802557
+14,1,1500.0,9.0,5.0,gaussian,conjugate_r3,Random coil,22.27744259368371
+14,1,1500.0,9.0,5.0,gaussian,conjugate_r3,alpha-helix,17.53472487310575
+14,1,1500.0,9.0,5.0,gaussian,conjugate_r3,beta-sheet,38.53787472800552
+14,1,1500.0,9.0,5.0,gaussian,conjugate_r3,"beta-sheet (antiparallel, high freq.)",6.779034795822501
+14,1,1500.0,9.0,5.0,gaussian,conjugate_r3,beta-turn,14.870923009382516
+14,1,1500.0,9.0,5.0,gaussian,conjugate_r3,helix + coil,39.81216746678946
+14,1,1500.0,9.0,5.0,gaussian,native_r1,Random coil,20.694915751559748
+14,1,1500.0,9.0,5.0,gaussian,native_r1,alpha-helix,24.596136959119384
+14,1,1500.0,9.0,5.0,gaussian,native_r1,beta-sheet,33.436907055041914
+14,1,1500.0,9.0,5.0,gaussian,native_r1,"beta-sheet (antiparallel, high freq.)",5.6974933334009235
+14,1,1500.0,9.0,5.0,gaussian,native_r1,beta-turn,15.57454690087803
+14,1,1500.0,9.0,5.0,gaussian,native_r1,helix + coil,45.29105271067913
+14,1,1500.0,9.0,5.0,gaussian,native_r2,Random coil,20.396495292241973
+14,1,1500.0,9.0,5.0,gaussian,native_r2,alpha-helix,26.646315469629425
+14,1,1500.0,9.0,5.0,gaussian,native_r2,beta-sheet,32.77834296078534
+14,1,1500.0,9.0,5.0,gaussian,native_r2,"beta-sheet (antiparallel, high freq.)",5.617028188355191
+14,1,1500.0,9.0,5.0,gaussian,native_r2,beta-turn,14.561818088988066
+14,1,1500.0,9.0,5.0,gaussian,native_r2,helix + coil,47.042810761871394
+14,1,1500.0,9.0,5.0,gaussian,native_r3,Random coil,20.49336104269344
+14,1,1500.0,9.0,5.0,gaussian,native_r3,alpha-helix,25.68252491361173
+14,1,1500.0,9.0,5.0,gaussian,native_r3,beta-sheet,32.896919973246504
+14,1,1500.0,9.0,5.0,gaussian,native_r3,"beta-sheet (antiparallel, high freq.)",5.772955013913131
+14,1,1500.0,9.0,5.0,gaussian,native_r3,beta-turn,15.154239056535191
+14,1,1500.0,9.0,5.0,gaussian,native_r3,helix + coil,46.175885956305166
+15,1,1500.0,9.0,5.0,pseudovoigt,conjugate_r1,Random coil,20.950758130858883
+15,1,1500.0,9.0,5.0,pseudovoigt,conjugate_r1,alpha-helix,18.282562574277357
+15,1,1500.0,9.0,5.0,pseudovoigt,conjugate_r1,beta-sheet,37.79219712186873
+15,1,1500.0,9.0,5.0,pseudovoigt,conjugate_r1,"beta-sheet (antiparallel, high freq.)",6.849987153232019
+15,1,1500.0,9.0,5.0,pseudovoigt,conjugate_r1,beta-turn,16.12449501976302
+15,1,1500.0,9.0,5.0,pseudovoigt,conjugate_r1,helix + coil,39.23332070513624
+15,1,1500.0,9.0,5.0,pseudovoigt,conjugate_r2,Random coil,19.404398866210844
+15,1,1500.0,9.0,5.0,pseudovoigt,conjugate_r2,alpha-helix,16.385278387163545
+15,1,1500.0,9.0,5.0,pseudovoigt,conjugate_r2,beta-sheet,41.83737042593435
+15,1,1500.0,9.0,5.0,pseudovoigt,conjugate_r2,"beta-sheet (antiparallel, high freq.)",6.21873931218963
+15,1,1500.0,9.0,5.0,pseudovoigt,conjugate_r2,beta-turn,16.154213008501632
+15,1,1500.0,9.0,5.0,pseudovoigt,conjugate_r2,helix + coil,35.78967725337439
+15,1,1500.0,9.0,5.0,pseudovoigt,conjugate_r3,Random coil,21.571254054825335
+15,1,1500.0,9.0,5.0,pseudovoigt,conjugate_r3,alpha-helix,16.34359069476572
+15,1,1500.0,9.0,5.0,pseudovoigt,conjugate_r3,beta-sheet,40.44948465889809
+15,1,1500.0,9.0,5.0,pseudovoigt,conjugate_r3,"beta-sheet (antiparallel, high freq.)",6.439031509639956
+15,1,1500.0,9.0,5.0,pseudovoigt,conjugate_r3,beta-turn,15.196639081870899
+15,1,1500.0,9.0,5.0,pseudovoigt,conjugate_r3,helix + coil,37.914844749591055
+15,1,1500.0,9.0,5.0,pseudovoigt,native_r1,Random coil,19.995019911413895
+15,1,1500.0,9.0,5.0,pseudovoigt,native_r1,alpha-helix,23.885780755026286
+15,1,1500.0,9.0,5.0,pseudovoigt,native_r1,beta-sheet,35.2261599312888
+15,1,1500.0,9.0,5.0,pseudovoigt,native_r1,"beta-sheet (antiparallel, high freq.)",5.291865448465209
+15,1,1500.0,9.0,5.0,pseudovoigt,native_r1,beta-turn,15.601173953805795
+15,1,1500.0,9.0,5.0,pseudovoigt,native_r1,helix + coil,43.88080066644018
+15,1,1500.0,9.0,5.0,pseudovoigt,native_r2,Random coil,19.65089705832588
+15,1,1500.0,9.0,5.0,pseudovoigt,native_r2,alpha-helix,26.105795753638127
+15,1,1500.0,9.0,5.0,pseudovoigt,native_r2,beta-sheet,34.53908568332909
+15,1,1500.0,9.0,5.0,pseudovoigt,native_r2,"beta-sheet (antiparallel, high freq.)",5.250606087475516
+15,1,1500.0,9.0,5.0,pseudovoigt,native_r2,beta-turn,14.453615417231383
+15,1,1500.0,9.0,5.0,pseudovoigt,native_r2,helix + coil,45.75669281196401
+15,1,1500.0,9.0,5.0,pseudovoigt,native_r3,Random coil,19.771189814254434
+15,1,1500.0,9.0,5.0,pseudovoigt,native_r3,alpha-helix,25.05923727794687
+15,1,1500.0,9.0,5.0,pseudovoigt,native_r3,beta-sheet,34.654607364881066
+15,1,1500.0,9.0,5.0,pseudovoigt,native_r3,"beta-sheet (antiparallel, high freq.)",5.389469692123823
+15,1,1500.0,9.0,5.0,pseudovoigt,native_r3,beta-turn,15.125495850793808
+15,1,1500.0,9.0,5.0,pseudovoigt,native_r3,helix + coil,44.830427092201305
+16,1,1500.0,11.0,3.0,gaussian,conjugate_r1,Random coil,21.60424913963861
+16,1,1500.0,11.0,3.0,gaussian,conjugate_r1,alpha-helix,19.365691083482446
+16,1,1500.0,11.0,3.0,gaussian,conjugate_r1,beta-sheet,35.81325241708689
+16,1,1500.0,11.0,3.0,gaussian,conjugate_r1,"beta-sheet (antiparallel, high freq.)",7.282426266011716
+16,1,1500.0,11.0,3.0,gaussian,conjugate_r1,beta-turn,15.934381093780326
+16,1,1500.0,11.0,3.0,gaussian,conjugate_r1,helix + coil,40.96994022312106
+16,1,1500.0,11.0,3.0,gaussian,conjugate_r2,Random coil,20.340131904076735
+16,1,1500.0,11.0,3.0,gaussian,conjugate_r2,alpha-helix,17.442339514041407
+16,1,1500.0,11.0,3.0,gaussian,conjugate_r2,beta-sheet,39.73362061260858
+16,1,1500.0,11.0,3.0,gaussian,conjugate_r2,"beta-sheet (antiparallel, high freq.)",6.62549765207716
+16,1,1500.0,11.0,3.0,gaussian,conjugate_r2,beta-turn,15.858410317196114
+16,1,1500.0,11.0,3.0,gaussian,conjugate_r2,helix + coil,37.78247141811814
+16,1,1500.0,11.0,3.0,gaussian,conjugate_r3,Random coil,22.277439128417488
+16,1,1500.0,11.0,3.0,gaussian,conjugate_r3,alpha-helix,17.534728402719516
+16,1,1500.0,11.0,3.0,gaussian,conjugate_r3,beta-sheet,38.53787037812963
+16,1,1500.0,11.0,3.0,gaussian,conjugate_r3,"beta-sheet (antiparallel, high freq.)",6.779035959192037
+16,1,1500.0,11.0,3.0,gaussian,conjugate_r3,beta-turn,14.870926131541319
+16,1,1500.0,11.0,3.0,gaussian,conjugate_r3,helix + coil,39.81216753113701
+16,1,1500.0,11.0,3.0,gaussian,native_r1,Random coil,20.69491286349121
+16,1,1500.0,11.0,3.0,gaussian,native_r1,alpha-helix,24.596139756087002
+16,1,1500.0,11.0,3.0,gaussian,native_r1,beta-sheet,33.43690783890991
+16,1,1500.0,11.0,3.0,gaussian,native_r1,"beta-sheet (antiparallel, high freq.)",5.697493039834792
+16,1,1500.0,11.0,3.0,gaussian,native_r1,beta-turn,15.574546501677085
+16,1,1500.0,11.0,3.0,gaussian,native_r1,helix + coil,45.29105261957821
+16,1,1500.0,11.0,3.0,gaussian,native_r2,Random coil,20.39649239800022
+16,1,1500.0,11.0,3.0,gaussian,native_r2,alpha-helix,26.646318553489696
+16,1,1500.0,11.0,3.0,gaussian,native_r2,beta-sheet,32.778344644778485
+16,1,1500.0,11.0,3.0,gaussian,native_r2,"beta-sheet (antiparallel, high freq.)",5.617027506825288
+16,1,1500.0,11.0,3.0,gaussian,native_r2,beta-turn,14.561816896906315
+16,1,1500.0,11.0,3.0,gaussian,native_r2,helix + coil,47.04281095148991
+16,1,1500.0,11.0,3.0,gaussian,native_r3,Random coil,20.493358362815407
+16,1,1500.0,11.0,3.0,gaussian,native_r3,alpha-helix,25.68252814478982
+16,1,1500.0,11.0,3.0,gaussian,native_r3,beta-sheet,32.89692254636902
+16,1,1500.0,11.0,3.0,gaussian,native_r3,"beta-sheet (antiparallel, high freq.)",5.772953851135459
+16,1,1500.0,11.0,3.0,gaussian,native_r3,beta-turn,15.154237094890307
+16,1,1500.0,11.0,3.0,gaussian,native_r3,helix + coil,46.17588650760523
+17,1,1500.0,11.0,3.0,pseudovoigt,conjugate_r1,Random coil,20.950758652817274
+17,1,1500.0,11.0,3.0,pseudovoigt,conjugate_r1,alpha-helix,18.282562885739146
+17,1,1500.0,11.0,3.0,pseudovoigt,conjugate_r1,beta-sheet,37.79219648569501
+17,1,1500.0,11.0,3.0,pseudovoigt,conjugate_r1,"beta-sheet (antiparallel, high freq.)",6.849986966875357
+17,1,1500.0,11.0,3.0,pseudovoigt,conjugate_r1,beta-turn,16.124495008873218
+17,1,1500.0,11.0,3.0,pseudovoigt,conjugate_r1,helix + coil,39.233321538556424
+17,1,1500.0,11.0,3.0,pseudovoigt,conjugate_r2,Random coil,19.40439928353273
+17,1,1500.0,11.0,3.0,pseudovoigt,conjugate_r2,alpha-helix,16.385278691588827
+17,1,1500.0,11.0,3.0,pseudovoigt,conjugate_r2,beta-sheet,41.83736984775341
+17,1,1500.0,11.0,3.0,pseudovoigt,conjugate_r2,"beta-sheet (antiparallel, high freq.)",6.218739214332396
+17,1,1500.0,11.0,3.0,pseudovoigt,conjugate_r2,beta-turn,16.154212962792638
+17,1,1500.0,11.0,3.0,pseudovoigt,conjugate_r2,helix + coil,35.789677975121556
+17,1,1500.0,11.0,3.0,pseudovoigt,conjugate_r3,Random coil,21.57125452952469
+17,1,1500.0,11.0,3.0,pseudovoigt,conjugate_r3,alpha-helix,16.34359098945681
+17,1,1500.0,11.0,3.0,pseudovoigt,conjugate_r3,beta-sheet,40.449484037548046
+17,1,1500.0,11.0,3.0,pseudovoigt,conjugate_r3,"beta-sheet (antiparallel, high freq.)",6.439031359902791
+17,1,1500.0,11.0,3.0,pseudovoigt,conjugate_r3,beta-turn,15.196639083567655
+17,1,1500.0,11.0,3.0,pseudovoigt,conjugate_r3,helix + coil,37.9148455189815
+17,1,1500.0,11.0,3.0,pseudovoigt,native_r1,Random coil,19.995020260193932
+17,1,1500.0,11.0,3.0,pseudovoigt,native_r1,alpha-helix,23.885781137378412
+17,1,1500.0,11.0,3.0,pseudovoigt,native_r1,beta-sheet,35.226159358376755
+17,1,1500.0,11.0,3.0,pseudovoigt,native_r1,"beta-sheet (antiparallel, high freq.)",5.291865276119316
+17,1,1500.0,11.0,3.0,pseudovoigt,native_r1,beta-turn,15.60117396793159
+17,1,1500.0,11.0,3.0,pseudovoigt,native_r1,helix + coil,43.88080139757234
+17,1,1500.0,11.0,3.0,pseudovoigt,native_r2,Random coil,19.650897463548553
+17,1,1500.0,11.0,3.0,pseudovoigt,native_r2,alpha-helix,26.105796244467445
+17,1,1500.0,11.0,3.0,pseudovoigt,native_r2,beta-sheet,34.53908512075087
+17,1,1500.0,11.0,3.0,pseudovoigt,native_r2,"beta-sheet (antiparallel, high freq.)",5.25060568734071
+17,1,1500.0,11.0,3.0,pseudovoigt,native_r2,beta-turn,14.45361548389243
+17,1,1500.0,11.0,3.0,pseudovoigt,native_r2,helix + coil,45.756693708016
+17,1,1500.0,11.0,3.0,pseudovoigt,native_r3,Random coil,19.771190057628708
+17,1,1500.0,11.0,3.0,pseudovoigt,native_r3,alpha-helix,25.05923766771207
+17,1,1500.0,11.0,3.0,pseudovoigt,native_r3,beta-sheet,34.65460685509143
+17,1,1500.0,11.0,3.0,pseudovoigt,native_r3,"beta-sheet (antiparallel, high freq.)",5.38946964997782
+17,1,1500.0,11.0,3.0,pseudovoigt,native_r3,beta-turn,15.12549576958998
+17,1,1500.0,11.0,3.0,pseudovoigt,native_r3,helix + coil,44.830427725340776
+18,1,1500.0,11.0,5.0,gaussian,conjugate_r1,Random coil,21.604249586680517
+18,1,1500.0,11.0,5.0,gaussian,conjugate_r1,alpha-helix,19.365690520748856
+18,1,1500.0,11.0,5.0,gaussian,conjugate_r1,beta-sheet,35.81325286896843
+18,1,1500.0,11.0,5.0,gaussian,conjugate_r1,"beta-sheet (antiparallel, high freq.)",7.282426112040101
+18,1,1500.0,11.0,5.0,gaussian,conjugate_r1,beta-turn,15.934380911562108
+18,1,1500.0,11.0,5.0,gaussian,conjugate_r1,helix + coil,40.96994010742937
+18,1,1500.0,11.0,5.0,gaussian,conjugate_r2,Random coil,20.34013225802884
+18,1,1500.0,11.0,5.0,gaussian,conjugate_r2,alpha-helix,17.442339061086205
+18,1,1500.0,11.0,5.0,gaussian,conjugate_r2,beta-sheet,39.7336206018279
+18,1,1500.0,11.0,5.0,gaussian,conjugate_r2,"beta-sheet (antiparallel, high freq.)",6.625497626231284
+18,1,1500.0,11.0,5.0,gaussian,conjugate_r2,beta-turn,15.858410452825769
+18,1,1500.0,11.0,5.0,gaussian,conjugate_r2,helix + coil,37.78247131911505
+18,1,1500.0,11.0,5.0,gaussian,conjugate_r3,Random coil,22.277439564794275
+18,1,1500.0,11.0,5.0,gaussian,conjugate_r3,alpha-helix,17.53472786733456
+18,1,1500.0,11.0,5.0,gaussian,conjugate_r3,beta-sheet,38.537870747389
+18,1,1500.0,11.0,5.0,gaussian,conjugate_r3,"beta-sheet (antiparallel, high freq.)",6.7790358042205785
+18,1,1500.0,11.0,5.0,gaussian,conjugate_r3,beta-turn,14.87092601626157
+18,1,1500.0,11.0,5.0,gaussian,conjugate_r3,helix + coil,39.81216743212883
+18,1,1500.0,11.0,5.0,gaussian,native_r1,Random coil,20.69491330609613
+18,1,1500.0,11.0,5.0,gaussian,native_r1,alpha-helix,24.596139234298143
+18,1,1500.0,11.0,5.0,gaussian,native_r1,beta-sheet,33.43690784800429
+18,1,1500.0,11.0,5.0,gaussian,native_r1,"beta-sheet (antiparallel, high freq.)",5.69749299048799
+18,1,1500.0,11.0,5.0,gaussian,native_r1,beta-turn,15.574546621113447
+18,1,1500.0,11.0,5.0,gaussian,native_r1,helix + coil,45.291052540394276
+18,1,1500.0,11.0,5.0,gaussian,native_r2,Random coil,20.396492856669337
+18,1,1500.0,11.0,5.0,gaussian,native_r2,alpha-helix,26.646318016064757
+18,1,1500.0,11.0,5.0,gaussian,native_r2,beta-sheet,32.77834462033668
+18,1,1500.0,11.0,5.0,gaussian,native_r2,"beta-sheet (antiparallel, high freq.)",5.617027465653516
+18,1,1500.0,11.0,5.0,gaussian,native_r2,beta-turn,14.561817041275713
+18,1,1500.0,11.0,5.0,gaussian,native_r2,helix + coil,47.042810872734094
+18,1,1500.0,11.0,5.0,gaussian,native_r3,Random coil,20.4933588262959
+18,1,1500.0,11.0,5.0,gaussian,native_r3,alpha-helix,25.682527632239573
+18,1,1500.0,11.0,5.0,gaussian,native_r3,beta-sheet,32.89692265030055
+18,1,1500.0,11.0,5.0,gaussian,native_r3,"beta-sheet (antiparallel, high freq.)",5.772953764529398
+18,1,1500.0,11.0,5.0,gaussian,native_r3,beta-turn,15.154237126634582
+18,1,1500.0,11.0,5.0,gaussian,native_r3,helix + coil,46.17588645853547
+19,1,1500.0,11.0,5.0,pseudovoigt,conjugate_r1,Random coil,20.95075672329633
+19,1,1500.0,11.0,5.0,pseudovoigt,conjugate_r1,alpha-helix,18.282563855865178
+19,1,1500.0,11.0,5.0,pseudovoigt,conjugate_r1,beta-sheet,37.792197287211245
+19,1,1500.0,11.0,5.0,pseudovoigt,conjugate_r1,"beta-sheet (antiparallel, high freq.)",6.849987814071199
+19,1,1500.0,11.0,5.0,pseudovoigt,conjugate_r1,beta-turn,16.124494319556046
+19,1,1500.0,11.0,5.0,pseudovoigt,conjugate_r1,helix + coil,39.23332057916151
+19,1,1500.0,11.0,5.0,pseudovoigt,conjugate_r2,Random coil,19.404397654509726
+19,1,1500.0,11.0,5.0,pseudovoigt,conjugate_r2,alpha-helix,16.38527980214344
+19,1,1500.0,11.0,5.0,pseudovoigt,conjugate_r2,beta-sheet,41.83737055906152
+19,1,1500.0,11.0,5.0,pseudovoigt,conjugate_r2,"beta-sheet (antiparallel, high freq.)",6.218739619113224
+19,1,1500.0,11.0,5.0,pseudovoigt,conjugate_r2,beta-turn,16.154212365172082
+19,1,1500.0,11.0,5.0,pseudovoigt,conjugate_r2,helix + coil,35.789677456653166
+19,1,1500.0,11.0,5.0,pseudovoigt,conjugate_r3,Random coil,21.571252802345608
+19,1,1500.0,11.0,5.0,pseudovoigt,conjugate_r3,alpha-helix,16.343592161399556
+19,1,1500.0,11.0,5.0,pseudovoigt,conjugate_r3,beta-sheet,40.4494847235575
+19,1,1500.0,11.0,5.0,pseudovoigt,conjugate_r3,"beta-sheet (antiparallel, high freq.)",6.439031789604932
+19,1,1500.0,11.0,5.0,pseudovoigt,conjugate_r3,beta-turn,15.196638523092435
+19,1,1500.0,11.0,5.0,pseudovoigt,conjugate_r3,helix + coil,37.91484496374517
+19,1,1500.0,11.0,5.0,pseudovoigt,native_r1,Random coil,19.995018385621933
+19,1,1500.0,11.0,5.0,pseudovoigt,native_r1,alpha-helix,23.885782281381818
+19,1,1500.0,11.0,5.0,pseudovoigt,native_r1,beta-sheet,35.226160169657646
+19,1,1500.0,11.0,5.0,pseudovoigt,native_r1,"beta-sheet (antiparallel, high freq.)",5.291865940443919
+19,1,1500.0,11.0,5.0,pseudovoigt,native_r1,beta-turn,15.601173222894685
+19,1,1500.0,11.0,5.0,pseudovoigt,native_r1,helix + coil,43.880800667003754
+19,1,1500.0,11.0,5.0,pseudovoigt,native_r2,Random coil,19.650895427237145
+19,1,1500.0,11.0,5.0,pseudovoigt,native_r2,alpha-helix,26.105797329501645
+19,1,1500.0,11.0,5.0,pseudovoigt,native_r2,beta-sheet,34.53908584578862
+19,1,1500.0,11.0,5.0,pseudovoigt,native_r2,"beta-sheet (antiparallel, high freq.)",5.250606660620188
+19,1,1500.0,11.0,5.0,pseudovoigt,native_r2,beta-turn,14.453614736852403
+19,1,1500.0,11.0,5.0,pseudovoigt,native_r2,helix + coil,45.756692756738786
+19,1,1500.0,11.0,5.0,pseudovoigt,native_r3,Random coil,19.7711883308835
+19,1,1500.0,11.0,5.0,pseudovoigt,native_r3,alpha-helix,25.059238898858712
+19,1,1500.0,11.0,5.0,pseudovoigt,native_r3,beta-sheet,34.65460750975243
+19,1,1500.0,11.0,5.0,pseudovoigt,native_r3,"beta-sheet (antiparallel, high freq.)",5.389470035628659
+19,1,1500.0,11.0,5.0,pseudovoigt,native_r3,beta-turn,15.12549522487669
+19,1,1500.0,11.0,5.0,pseudovoigt,native_r3,helix + coil,44.83042722974221
+20,1,1500.0,13.0,3.0,gaussian,conjugate_r1,Random coil,21.604249657295643
+20,1,1500.0,13.0,3.0,gaussian,conjugate_r1,alpha-helix,19.365690691252357
+20,1,1500.0,13.0,3.0,gaussian,conjugate_r1,beta-sheet,35.8132519207227
+20,1,1500.0,13.0,3.0,gaussian,conjugate_r1,"beta-sheet (antiparallel, high freq.)",7.282426345880483
+20,1,1500.0,13.0,3.0,gaussian,conjugate_r1,beta-turn,15.93438138484881
+20,1,1500.0,13.0,3.0,gaussian,conjugate_r1,helix + coil,40.969940348548
+20,1,1500.0,13.0,3.0,gaussian,conjugate_r2,Random coil,20.340132441013797
+20,1,1500.0,13.0,3.0,gaussian,conjugate_r2,alpha-helix,17.44233909415243
+20,1,1500.0,13.0,3.0,gaussian,conjugate_r2,beta-sheet,39.7336204044419
+20,1,1500.0,13.0,3.0,gaussian,conjugate_r2,"beta-sheet (antiparallel, high freq.)",6.625497657680255
+20,1,1500.0,13.0,3.0,gaussian,conjugate_r2,beta-turn,15.858410402711609
+20,1,1500.0,13.0,3.0,gaussian,conjugate_r2,helix + coil,37.78247153516622
+20,1,1500.0,13.0,3.0,gaussian,conjugate_r3,Random coil,22.277439703292394
+20,1,1500.0,13.0,3.0,gaussian,conjugate_r3,alpha-helix,17.534727951992505
+20,1,1500.0,13.0,3.0,gaussian,conjugate_r3,beta-sheet,38.5378702653613
+20,1,1500.0,13.0,3.0,gaussian,conjugate_r3,"beta-sheet (antiparallel, high freq.)",6.779035930775
+20,1,1500.0,13.0,3.0,gaussian,conjugate_r3,beta-turn,14.870926148578809
+20,1,1500.0,13.0,3.0,gaussian,conjugate_r3,helix + coil,39.812167655284895
+20,1,1500.0,13.0,3.0,gaussian,native_r1,Random coil,20.694913394157446
+20,1,1500.0,13.0,3.0,gaussian,native_r1,alpha-helix,24.596139251892453
+20,1,1500.0,13.0,3.0,gaussian,native_r1,beta-sheet,33.4369072426276
+20,1,1500.0,13.0,3.0,gaussian,native_r1,"beta-sheet (antiparallel, high freq.)",5.697493201916119
+20,1,1500.0,13.0,3.0,gaussian,native_r1,beta-turn,15.574546909406372
+20,1,1500.0,13.0,3.0,gaussian,native_r1,helix + coil,45.2910526460499
+20,1,1500.0,13.0,3.0,gaussian,native_r2,Random coil,20.39649295050383
+20,1,1500.0,13.0,3.0,gaussian,native_r2,alpha-helix,26.646318013837053
+20,1,1500.0,13.0,3.0,gaussian,native_r2,beta-sheet,32.778344091681966
+20,1,1500.0,13.0,3.0,gaussian,native_r2,"beta-sheet (antiparallel, high freq.)",5.617027647302617
+20,1,1500.0,13.0,3.0,gaussian,native_r2,beta-turn,14.561817296674533
+20,1,1500.0,13.0,3.0,gaussian,native_r2,helix + coil,47.04281096434089
+20,1,1500.0,13.0,3.0,gaussian,native_r3,Random coil,20.49335896549162
+20,1,1500.0,13.0,3.0,gaussian,native_r3,alpha-helix,25.682527714822815
+20,1,1500.0,13.0,3.0,gaussian,native_r3,beta-sheet,32.896922483637056
+20,1,1500.0,13.0,3.0,gaussian,native_r3,"beta-sheet (antiparallel, high freq.)",5.772953790143573
+20,1,1500.0,13.0,3.0,gaussian,native_r3,beta-turn,15.154237045904937
+20,1,1500.0,13.0,3.0,gaussian,native_r3,helix + coil,46.175886680314434
+21,1,1500.0,13.0,3.0,pseudovoigt,conjugate_r1,Random coil,20.95075739064352
+21,1,1500.0,13.0,3.0,pseudovoigt,conjugate_r1,alpha-helix,18.282563382585955
+21,1,1500.0,13.0,3.0,pseudovoigt,conjugate_r1,beta-sheet,37.792197038711514
+21,1,1500.0,13.0,3.0,pseudovoigt,conjugate_r1,"beta-sheet (antiparallel, high freq.)",6.849987436141625
+21,1,1500.0,13.0,3.0,pseudovoigt,conjugate_r1,beta-turn,16.12449475191739
+21,1,1500.0,13.0,3.0,pseudovoigt,conjugate_r1,helix + coil,39.23332077322948
+21,1,1500.0,13.0,3.0,pseudovoigt,conjugate_r2,Random coil,19.40439820104856
+21,1,1500.0,13.0,3.0,pseudovoigt,conjugate_r2,alpha-helix,16.38527927463129
+21,1,1500.0,13.0,3.0,pseudovoigt,conjugate_r2,beta-sheet,41.837370372190186
+21,1,1500.0,13.0,3.0,pseudovoigt,conjugate_r2,"beta-sheet (antiparallel, high freq.)",6.21873941492478
+21,1,1500.0,13.0,3.0,pseudovoigt,conjugate_r2,beta-turn,16.154212737205178
+21,1,1500.0,13.0,3.0,pseudovoigt,conjugate_r2,helix + coil,35.78967747567985
+21,1,1500.0,13.0,3.0,pseudovoigt,conjugate_r3,Random coil,21.571253386936284
+21,1,1500.0,13.0,3.0,pseudovoigt,conjugate_r3,alpha-helix,16.343591636431512
+21,1,1500.0,13.0,3.0,pseudovoigt,conjugate_r3,beta-sheet,40.44948450672127
+21,1,1500.0,13.0,3.0,pseudovoigt,conjugate_r3,"beta-sheet (antiparallel, high freq.)",6.439031562483079
+21,1,1500.0,13.0,3.0,pseudovoigt,conjugate_r3,beta-turn,15.19663890742784
+21,1,1500.0,13.0,3.0,pseudovoigt,conjugate_r3,helix + coil,37.914845023367796
+21,1,1500.0,13.0,3.0,pseudovoigt,native_r1,Random coil,19.99501904592398
+21,1,1500.0,13.0,3.0,pseudovoigt,native_r1,alpha-helix,23.88578172738072
+21,1,1500.0,13.0,3.0,pseudovoigt,native_r1,beta-sheet,35.22615991805648
+21,1,1500.0,13.0,3.0,pseudovoigt,native_r1,"beta-sheet (antiparallel, high freq.)",5.291865630936928
+21,1,1500.0,13.0,3.0,pseudovoigt,native_r1,beta-turn,15.601173677701906
+21,1,1500.0,13.0,3.0,pseudovoigt,native_r1,helix + coil,43.8808007733047
+21,1,1500.0,13.0,3.0,pseudovoigt,native_r2,Random coil,19.650896227293913
+21,1,1500.0,13.0,3.0,pseudovoigt,native_r2,alpha-helix,26.105796827989334
+21,1,1500.0,13.0,3.0,pseudovoigt,native_r2,beta-sheet,34.539085607923695
+21,1,1500.0,13.0,3.0,pseudovoigt,native_r2,"beta-sheet (antiparallel, high freq.)",5.250606080907516
+21,1,1500.0,13.0,3.0,pseudovoigt,native_r2,beta-turn,14.453615255885527
+21,1,1500.0,13.0,3.0,pseudovoigt,native_r2,helix + coil,45.75669305528325
+21,1,1500.0,13.0,3.0,pseudovoigt,native_r3,Random coil,19.771188942857012
+21,1,1500.0,13.0,3.0,pseudovoigt,native_r3,alpha-helix,25.05923831043095
+21,1,1500.0,13.0,3.0,pseudovoigt,native_r3,beta-sheet,34.65460731312653
+21,1,1500.0,13.0,3.0,pseudovoigt,native_r3,"beta-sheet (antiparallel, high freq.)",5.389469815262057
+21,1,1500.0,13.0,3.0,pseudovoigt,native_r3,beta-turn,15.125495618323441
+21,1,1500.0,13.0,3.0,pseudovoigt,native_r3,helix + coil,44.830427253287965
+22,1,1500.0,13.0,5.0,gaussian,conjugate_r1,Random coil,21.604250202119793
+22,1,1500.0,13.0,5.0,gaussian,conjugate_r1,alpha-helix,19.36569049599702
+22,1,1500.0,13.0,5.0,gaussian,conjugate_r1,beta-sheet,35.81325215684724
+22,1,1500.0,13.0,5.0,gaussian,conjugate_r1,"beta-sheet (antiparallel, high freq.)",7.282426260877389
+22,1,1500.0,13.0,5.0,gaussian,conjugate_r1,beta-turn,15.934380884158546
+22,1,1500.0,13.0,5.0,gaussian,conjugate_r1,helix + coil,40.969940698116815
+22,1,1500.0,13.0,5.0,gaussian,conjugate_r2,Random coil,20.340132956452486
+22,1,1500.0,13.0,5.0,gaussian,conjugate_r2,alpha-helix,17.442338926492468
+22,1,1500.0,13.0,5.0,gaussian,conjugate_r2,beta-sheet,39.733620571177504
+22,1,1500.0,13.0,5.0,gaussian,conjugate_r2,"beta-sheet (antiparallel, high freq.)",6.6254975439809485
+22,1,1500.0,13.0,5.0,gaussian,conjugate_r2,beta-turn,15.858410001896592
+22,1,1500.0,13.0,5.0,gaussian,conjugate_r2,helix + coil,37.782471882944954
+22,1,1500.0,13.0,5.0,gaussian,conjugate_r3,Random coil,22.277440264283225
+22,1,1500.0,13.0,5.0,gaussian,conjugate_r3,alpha-helix,17.534727767580733
+22,1,1500.0,13.0,5.0,gaussian,conjugate_r3,beta-sheet,38.53787035735892
+22,1,1500.0,13.0,5.0,gaussian,conjugate_r3,"beta-sheet (antiparallel, high freq.)",6.77903583509781
+22,1,1500.0,13.0,5.0,gaussian,conjugate_r3,beta-turn,14.87092577567931
+22,1,1500.0,13.0,5.0,gaussian,conjugate_r3,helix + coil,39.81216803186396
+22,1,1500.0,13.0,5.0,gaussian,native_r1,Random coil,20.69491387950101
+22,1,1500.0,13.0,5.0,gaussian,native_r1,alpha-helix,24.596139159870106
+22,1,1500.0,13.0,5.0,gaussian,native_r1,beta-sheet,33.4369069755686
+22,1,1500.0,13.0,5.0,gaussian,native_r1,"beta-sheet (antiparallel, high freq.)",5.697493235346747
+22,1,1500.0,13.0,5.0,gaussian,native_r1,beta-turn,15.574546749713553
+22,1,1500.0,13.0,5.0,gaussian,native_r1,helix + coil,45.291053039371114
+22,1,1500.0,13.0,5.0,gaussian,native_r2,Random coil,20.39649340081045
+22,1,1500.0,13.0,5.0,gaussian,native_r2,alpha-helix,26.646317816928896
+22,1,1500.0,13.0,5.0,gaussian,native_r2,beta-sheet,32.77834341005762
+22,1,1500.0,13.0,5.0,gaussian,native_r2,"beta-sheet (antiparallel, high freq.)",5.6170278483287115
+22,1,1500.0,13.0,5.0,gaussian,native_r2,beta-turn,14.561817523874314
+22,1,1500.0,13.0,5.0,gaussian,native_r2,helix + coil,47.04281121773934
+22,1,1500.0,13.0,5.0,gaussian,native_r3,Random coil,20.493359434682485
+22,1,1500.0,13.0,5.0,gaussian,native_r3,alpha-helix,25.682527592877744
+22,1,1500.0,13.0,5.0,gaussian,native_r3,beta-sheet,32.89692207912449
+22,1,1500.0,13.0,5.0,gaussian,native_r3,"beta-sheet (antiparallel, high freq.)",5.772953880564068
+22,1,1500.0,13.0,5.0,gaussian,native_r3,beta-turn,15.154237012751219
+22,1,1500.0,13.0,5.0,gaussian,native_r3,helix + coil,46.17588702756023
+23,1,1500.0,13.0,5.0,pseudovoigt,conjugate_r1,Random coil,20.95075671587647
+23,1,1500.0,13.0,5.0,pseudovoigt,conjugate_r1,alpha-helix,18.282564029977582
+23,1,1500.0,13.0,5.0,pseudovoigt,conjugate_r1,beta-sheet,37.79219717301546
+23,1,1500.0,13.0,5.0,pseudovoigt,conjugate_r1,"beta-sheet (antiparallel, high freq.)",6.849987772519381
+23,1,1500.0,13.0,5.0,pseudovoigt,conjugate_r1,beta-turn,16.124494308611112
+23,1,1500.0,13.0,5.0,pseudovoigt,conjugate_r1,helix + coil,39.23332074585405
+23,1,1500.0,13.0,5.0,pseudovoigt,conjugate_r2,Random coil,19.40439765522072
+23,1,1500.0,13.0,5.0,pseudovoigt,conjugate_r2,alpha-helix,16.385279949454254
+23,1,1500.0,13.0,5.0,pseudovoigt,conjugate_r2,beta-sheet,41.83737042864695
+23,1,1500.0,13.0,5.0,pseudovoigt,conjugate_r2,"beta-sheet (antiparallel, high freq.)",6.218739604897635
+23,1,1500.0,13.0,5.0,pseudovoigt,conjugate_r2,beta-turn,16.154212361780434
+23,1,1500.0,13.0,5.0,pseudovoigt,conjugate_r2,helix + coil,35.78967760467498
+23,1,1500.0,13.0,5.0,pseudovoigt,conjugate_r3,Random coil,21.57125279335785
+23,1,1500.0,13.0,5.0,pseudovoigt,conjugate_r3,alpha-helix,16.3435923246982
+23,1,1500.0,13.0,5.0,pseudovoigt,conjugate_r3,beta-sheet,40.449484585812804
+23,1,1500.0,13.0,5.0,pseudovoigt,conjugate_r3,"beta-sheet (antiparallel, high freq.)",6.43903177351995
+23,1,1500.0,13.0,5.0,pseudovoigt,conjugate_r3,beta-turn,15.196638522611178
+23,1,1500.0,13.0,5.0,pseudovoigt,conjugate_r3,helix + coil,37.91484511805605
+23,1,1500.0,13.0,5.0,pseudovoigt,native_r1,Random coil,19.995018362071672
+23,1,1500.0,13.0,5.0,pseudovoigt,native_r1,alpha-helix,23.885782466121956
+23,1,1500.0,13.0,5.0,pseudovoigt,native_r1,beta-sheet,35.22616004828123
+23,1,1500.0,13.0,5.0,pseudovoigt,native_r1,"beta-sheet (antiparallel, high freq.)",5.2918658928091595
+23,1,1500.0,13.0,5.0,pseudovoigt,native_r1,beta-turn,15.601173230715975
+23,1,1500.0,13.0,5.0,pseudovoigt,native_r1,helix + coil,43.88080082819363
+23,1,1500.0,13.0,5.0,pseudovoigt,native_r2,Random coil,19.650895402363204
+23,1,1500.0,13.0,5.0,pseudovoigt,native_r2,alpha-helix,26.105797524351072
+23,1,1500.0,13.0,5.0,pseudovoigt,native_r2,beta-sheet,34.5390857434958
+23,1,1500.0,13.0,5.0,pseudovoigt,native_r2,"beta-sheet (antiparallel, high freq.)",5.250606600724946
+23,1,1500.0,13.0,5.0,pseudovoigt,native_r2,beta-turn,14.453614729064974
+23,1,1500.0,13.0,5.0,pseudovoigt,native_r2,helix + coil,45.75669292671428
+23,1,1500.0,13.0,5.0,pseudovoigt,native_r3,Random coil,19.77118828945546
+23,1,1500.0,13.0,5.0,pseudovoigt,native_r3,alpha-helix,25.059239077877564
+23,1,1500.0,13.0,5.0,pseudovoigt,native_r3,beta-sheet,34.6546074012052
+23,1,1500.0,13.0,5.0,pseudovoigt,native_r3,"beta-sheet (antiparallel, high freq.)",5.389470014423099
+23,1,1500.0,13.0,5.0,pseudovoigt,native_r3,beta-turn,15.125495217038694
+23,1,1500.0,13.0,5.0,pseudovoigt,native_r3,helix + coil,44.83042736733302
+24,2,1480.0,9.0,3.0,gaussian,conjugate_r1,Random coil,21.622350708054718
+24,2,1480.0,9.0,3.0,gaussian,conjugate_r1,alpha-helix,19.34704053721392
+24,2,1480.0,9.0,3.0,gaussian,conjugate_r1,beta-sheet,35.888612671895494
+24,2,1480.0,9.0,3.0,gaussian,conjugate_r1,"beta-sheet (antiparallel, high freq.)",7.241774056208962
+24,2,1480.0,9.0,3.0,gaussian,conjugate_r1,beta-turn,15.90022202662691
+24,2,1480.0,9.0,3.0,gaussian,conjugate_r1,helix + coil,40.96939124526864
+24,2,1480.0,9.0,3.0,gaussian,conjugate_r2,Random coil,20.36074735645673
+24,2,1480.0,9.0,3.0,gaussian,conjugate_r2,alpha-helix,17.417992260570966
+24,2,1480.0,9.0,3.0,gaussian,conjugate_r2,beta-sheet,39.85821644284914
+24,2,1480.0,9.0,3.0,gaussian,conjugate_r2,"beta-sheet (antiparallel, high freq.)",6.563109821339994
+24,2,1480.0,9.0,3.0,gaussian,conjugate_r2,beta-turn,15.799934118783153
+24,2,1480.0,9.0,3.0,gaussian,conjugate_r2,helix + coil,37.778739617027696
+24,2,1480.0,9.0,3.0,gaussian,conjugate_r3,Random coil,22.299134634559977
+24,2,1480.0,9.0,3.0,gaussian,conjugate_r3,alpha-helix,17.51891133137049
+24,2,1480.0,9.0,3.0,gaussian,conjugate_r3,beta-sheet,38.604906323279664
+24,2,1480.0,9.0,3.0,gaussian,conjugate_r3,"beta-sheet (antiparallel, high freq.)",6.734547469665646
+24,2,1480.0,9.0,3.0,gaussian,conjugate_r3,beta-turn,14.842500241124233
+24,2,1480.0,9.0,3.0,gaussian,conjugate_r3,helix + coil,39.818045965930466
+24,2,1480.0,9.0,3.0,gaussian,native_r1,Random coil,20.71723832166065
+24,2,1480.0,9.0,3.0,gaussian,native_r1,alpha-helix,24.595837784421605
+24,2,1480.0,9.0,3.0,gaussian,native_r1,beta-sheet,33.53189527353154
+24,2,1480.0,9.0,3.0,gaussian,native_r1,"beta-sheet (antiparallel, high freq.)",5.640786648797886
+24,2,1480.0,9.0,3.0,gaussian,native_r1,beta-turn,15.51424197158833
+24,2,1480.0,9.0,3.0,gaussian,native_r1,helix + coil,45.31307610608225
+24,2,1480.0,9.0,3.0,gaussian,native_r2,Random coil,20.40924653831793
+24,2,1480.0,9.0,3.0,gaussian,native_r2,alpha-helix,26.63089146562608
+24,2,1480.0,9.0,3.0,gaussian,native_r2,beta-sheet,32.79731358212713
+24,2,1480.0,9.0,3.0,gaussian,native_r2,"beta-sheet (antiparallel, high freq.)",5.5969320437449674
+24,2,1480.0,9.0,3.0,gaussian,native_r2,beta-turn,14.565616370183884
+24,2,1480.0,9.0,3.0,gaussian,native_r2,helix + coil,47.04013800394401
+24,2,1480.0,9.0,3.0,gaussian,native_r3,Random coil,20.51804427113614
+24,2,1480.0,9.0,3.0,gaussian,native_r3,alpha-helix,25.699273771835013
+24,2,1480.0,9.0,3.0,gaussian,native_r3,beta-sheet,33.014990542535145
+24,2,1480.0,9.0,3.0,gaussian,native_r3,"beta-sheet (antiparallel, high freq.)",5.700444675603255
+24,2,1480.0,9.0,3.0,gaussian,native_r3,beta-turn,15.067246738890443
+24,2,1480.0,9.0,3.0,gaussian,native_r3,helix + coil,46.21731804297116
+25,2,1480.0,9.0,3.0,pseudovoigt,conjugate_r1,Random coil,21.054764350189856
+25,2,1480.0,9.0,3.0,pseudovoigt,conjugate_r1,alpha-helix,18.308880574050015
+25,2,1480.0,9.0,3.0,pseudovoigt,conjugate_r1,beta-sheet,36.97707197271937
+25,2,1480.0,9.0,3.0,pseudovoigt,conjugate_r1,"beta-sheet (antiparallel, high freq.)",7.103211678458394
+25,2,1480.0,9.0,3.0,pseudovoigt,conjugate_r1,beta-turn,16.556071424582363
+25,2,1480.0,9.0,3.0,pseudovoigt,conjugate_r1,helix + coil,39.36364492423987
+25,2,1480.0,9.0,3.0,pseudovoigt,conjugate_r2,Random coil,19.548446919065807
+25,2,1480.0,9.0,3.0,pseudovoigt,conjugate_r2,alpha-helix,16.52078818248437
+25,2,1480.0,9.0,3.0,pseudovoigt,conjugate_r2,beta-sheet,40.72864571441692
+25,2,1480.0,9.0,3.0,pseudovoigt,conjugate_r2,"beta-sheet (antiparallel, high freq.)",6.4957653662637584
+25,2,1480.0,9.0,3.0,pseudovoigt,conjugate_r2,beta-turn,16.70635381776915
+25,2,1480.0,9.0,3.0,pseudovoigt,conjugate_r2,helix + coil,36.06923510155018
+25,2,1480.0,9.0,3.0,pseudovoigt,conjugate_r3,Random coil,21.64977669902682
+25,2,1480.0,9.0,3.0,pseudovoigt,conjugate_r3,alpha-helix,16.457295237152696
+25,2,1480.0,9.0,3.0,pseudovoigt,conjugate_r3,beta-sheet,39.50369561359779
+25,2,1480.0,9.0,3.0,pseudovoigt,conjugate_r3,"beta-sheet (antiparallel, high freq.)",6.691164819056937
+25,2,1480.0,9.0,3.0,pseudovoigt,conjugate_r3,beta-turn,15.698067631165745
+25,2,1480.0,9.0,3.0,pseudovoigt,conjugate_r3,helix + coil,38.107071936179516
+25,2,1480.0,9.0,3.0,pseudovoigt,native_r1,Random coil,20.10556825855435
+25,2,1480.0,9.0,3.0,pseudovoigt,native_r1,alpha-helix,23.74421255056495
+25,2,1480.0,9.0,3.0,pseudovoigt,native_r1,beta-sheet,34.53905134185102
+25,2,1480.0,9.0,3.0,pseudovoigt,native_r1,"beta-sheet (antiparallel, high freq.)",5.5661191287562675
+25,2,1480.0,9.0,3.0,pseudovoigt,native_r1,beta-turn,16.045048720273407
+25,2,1480.0,9.0,3.0,pseudovoigt,native_r1,helix + coil,43.849780809119295
+25,2,1480.0,9.0,3.0,pseudovoigt,native_r2,Random coil,19.774951494738005
+25,2,1480.0,9.0,3.0,pseudovoigt,native_r2,alpha-helix,25.891676717747007
+25,2,1480.0,9.0,3.0,pseudovoigt,native_r2,beta-sheet,33.81860458518799
+25,2,1480.0,9.0,3.0,pseudovoigt,native_r2,"beta-sheet (antiparallel, high freq.)",5.532820667636303
+25,2,1480.0,9.0,3.0,pseudovoigt,native_r2,beta-turn,14.981946534690694
+25,2,1480.0,9.0,3.0,pseudovoigt,native_r2,helix + coil,45.66662821248501
+25,2,1480.0,9.0,3.0,pseudovoigt,native_r3,Random coil,19.89188444733339
+25,2,1480.0,9.0,3.0,pseudovoigt,native_r3,alpha-helix,24.886038572828813
+25,2,1480.0,9.0,3.0,pseudovoigt,native_r3,beta-sheet,33.90731314588129
+25,2,1480.0,9.0,3.0,pseudovoigt,native_r3,"beta-sheet (antiparallel, high freq.)",5.662146763855194
+25,2,1480.0,9.0,3.0,pseudovoigt,native_r3,beta-turn,15.652617070101321
+25,2,1480.0,9.0,3.0,pseudovoigt,native_r3,helix + coil,44.777923020162206
+26,2,1480.0,9.0,5.0,gaussian,conjugate_r1,Random coil,21.622348197268128
+26,2,1480.0,9.0,5.0,gaussian,conjugate_r1,alpha-helix,19.347043712531494
+26,2,1480.0,9.0,5.0,gaussian,conjugate_r1,beta-sheet,35.8886120677561
+26,2,1480.0,9.0,5.0,gaussian,conjugate_r1,"beta-sheet (antiparallel, high freq.)",7.2417747076950105
+26,2,1480.0,9.0,5.0,gaussian,conjugate_r1,beta-turn,15.900221314749276
+26,2,1480.0,9.0,5.0,gaussian,conjugate_r1,helix + coil,40.969391909799626
+26,2,1480.0,9.0,5.0,gaussian,conjugate_r2,Random coil,20.360744931631746
+26,2,1480.0,9.0,5.0,gaussian,conjugate_r2,alpha-helix,17.417995353497894
+26,2,1480.0,9.0,5.0,gaussian,conjugate_r2,beta-sheet,39.85821534174043
+26,2,1480.0,9.0,5.0,gaussian,conjugate_r2,"beta-sheet (antiparallel, high freq.)",6.563110669219174
+26,2,1480.0,9.0,5.0,gaussian,conjugate_r2,beta-turn,15.799933703910758
+26,2,1480.0,9.0,5.0,gaussian,conjugate_r2,helix + coil,37.77874028512964
+26,2,1480.0,9.0,5.0,gaussian,conjugate_r3,Random coil,22.29913131316654
+26,2,1480.0,9.0,5.0,gaussian,conjugate_r3,alpha-helix,17.518915152084688
+26,2,1480.0,9.0,5.0,gaussian,conjugate_r3,beta-sheet,38.60490161219857
+26,2,1480.0,9.0,5.0,gaussian,conjugate_r3,"beta-sheet (antiparallel, high freq.)",6.7345495153551855
+26,2,1480.0,9.0,5.0,gaussian,conjugate_r3,beta-turn,14.842502407195015
+26,2,1480.0,9.0,5.0,gaussian,conjugate_r3,helix + coil,39.81804646525123
+26,2,1480.0,9.0,5.0,gaussian,native_r1,Random coil,20.717235424807498
+26,2,1480.0,9.0,5.0,gaussian,native_r1,alpha-helix,24.595841047496737
+26,2,1480.0,9.0,5.0,gaussian,native_r1,beta-sheet,33.53189457463465
+26,2,1480.0,9.0,5.0,gaussian,native_r1,"beta-sheet (antiparallel, high freq.)",5.640787432723483
+26,2,1480.0,9.0,5.0,gaussian,native_r1,beta-turn,15.514241520337626
+26,2,1480.0,9.0,5.0,gaussian,native_r1,helix + coil,45.31307647230423
+26,2,1480.0,9.0,5.0,gaussian,native_r2,Random coil,20.409243609877564
+26,2,1480.0,9.0,5.0,gaussian,native_r2,alpha-helix,26.630894899353247
+26,2,1480.0,9.0,5.0,gaussian,native_r2,beta-sheet,32.79731346332441
+26,2,1480.0,9.0,5.0,gaussian,native_r2,"beta-sheet (antiparallel, high freq.)",5.596932560030893
+26,2,1480.0,9.0,5.0,gaussian,native_r2,beta-turn,14.56561546741389
+26,2,1480.0,9.0,5.0,gaussian,native_r2,helix + coil,47.040138509230815
+26,2,1480.0,9.0,5.0,gaussian,native_r3,Random coil,20.518041333593377
+26,2,1480.0,9.0,5.0,gaussian,native_r3,alpha-helix,25.699277102270074
+26,2,1480.0,9.0,5.0,gaussian,native_r3,beta-sheet,33.014990135360804
+26,2,1480.0,9.0,5.0,gaussian,native_r3,"beta-sheet (antiparallel, high freq.)",5.700445370992853
+26,2,1480.0,9.0,5.0,gaussian,native_r3,beta-turn,15.06724605778288
+26,2,1480.0,9.0,5.0,gaussian,native_r3,helix + coil,46.21731843586345
+27,2,1480.0,9.0,5.0,pseudovoigt,conjugate_r1,Random coil,21.054764429782217
+27,2,1480.0,9.0,5.0,pseudovoigt,conjugate_r1,alpha-helix,18.308880422089274
+27,2,1480.0,9.0,5.0,pseudovoigt,conjugate_r1,beta-sheet,36.977072177932435
+27,2,1480.0,9.0,5.0,pseudovoigt,conjugate_r1,"beta-sheet (antiparallel, high freq.)",7.103211631559349
+27,2,1480.0,9.0,5.0,pseudovoigt,conjugate_r1,beta-turn,16.556071338636727
+27,2,1480.0,9.0,5.0,pseudovoigt,conjugate_r1,helix + coil,39.36364485187149
+27,2,1480.0,9.0,5.0,pseudovoigt,conjugate_r2,Random coil,19.54844694783923
+27,2,1480.0,9.0,5.0,pseudovoigt,conjugate_r2,alpha-helix,16.520788078301237
+27,2,1480.0,9.0,5.0,pseudovoigt,conjugate_r2,beta-sheet,40.728645696084776
+27,2,1480.0,9.0,5.0,pseudovoigt,conjugate_r2,"beta-sheet (antiparallel, high freq.)",6.495765410451023
+27,2,1480.0,9.0,5.0,pseudovoigt,conjugate_r2,beta-turn,16.70635386732374
+27,2,1480.0,9.0,5.0,pseudovoigt,conjugate_r2,helix + coil,36.06923502614047
+27,2,1480.0,9.0,5.0,pseudovoigt,conjugate_r3,Random coil,21.649776730982072
+27,2,1480.0,9.0,5.0,pseudovoigt,conjugate_r3,alpha-helix,16.457295119385797
+27,2,1480.0,9.0,5.0,pseudovoigt,conjugate_r3,beta-sheet,39.5036956809547
+27,2,1480.0,9.0,5.0,pseudovoigt,conjugate_r3,"beta-sheet (antiparallel, high freq.)",6.691164826342224
+27,2,1480.0,9.0,5.0,pseudovoigt,conjugate_r3,beta-turn,15.698067642335221
+27,2,1480.0,9.0,5.0,pseudovoigt,conjugate_r3,helix + coil,38.10707185036787
+27,2,1480.0,9.0,5.0,pseudovoigt,native_r1,Random coil,20.105568316843886
+27,2,1480.0,9.0,5.0,pseudovoigt,native_r1,alpha-helix,23.744212412152898
+27,2,1480.0,9.0,5.0,pseudovoigt,native_r1,beta-sheet,34.539051417585505
+27,2,1480.0,9.0,5.0,pseudovoigt,native_r1,"beta-sheet (antiparallel, high freq.)",5.5661191238921
+27,2,1480.0,9.0,5.0,pseudovoigt,native_r1,beta-turn,16.045048729525615
+27,2,1480.0,9.0,5.0,pseudovoigt,native_r1,helix + coil,43.849780728996784
+27,2,1480.0,9.0,5.0,pseudovoigt,native_r2,Random coil,19.77495154583862
+27,2,1480.0,9.0,5.0,pseudovoigt,native_r2,alpha-helix,25.89167655492204
+27,2,1480.0,9.0,5.0,pseudovoigt,native_r2,beta-sheet,33.81860458749534
+27,2,1480.0,9.0,5.0,pseudovoigt,native_r2,"beta-sheet (antiparallel, high freq.)",5.53282071213086
+27,2,1480.0,9.0,5.0,pseudovoigt,native_r2,beta-turn,14.981946599613154
+27,2,1480.0,9.0,5.0,pseudovoigt,native_r2,helix + coil,45.66662810076066
+27,2,1480.0,9.0,5.0,pseudovoigt,native_r3,Random coil,19.891884470156914
+27,2,1480.0,9.0,5.0,pseudovoigt,native_r3,alpha-helix,24.88603838456466
+27,2,1480.0,9.0,5.0,pseudovoigt,native_r3,beta-sheet,33.907312974482004
+27,2,1480.0,9.0,5.0,pseudovoigt,native_r3,"beta-sheet (antiparallel, high freq.)",5.662146892157213
+27,2,1480.0,9.0,5.0,pseudovoigt,native_r3,beta-turn,15.65261727863922
+27,2,1480.0,9.0,5.0,pseudovoigt,native_r3,helix + coil,44.777922854721574
+28,2,1480.0,11.0,3.0,gaussian,conjugate_r1,Random coil,21.62235347302679
+28,2,1480.0,11.0,3.0,gaussian,conjugate_r1,alpha-helix,19.34703807254928
+28,2,1480.0,11.0,3.0,gaussian,conjugate_r1,beta-sheet,35.88861506476791
+28,2,1480.0,11.0,3.0,gaussian,conjugate_r1,"beta-sheet (antiparallel, high freq.)",7.241772867164102
+28,2,1480.0,11.0,3.0,gaussian,conjugate_r1,beta-turn,15.900220522491908
+28,2,1480.0,11.0,3.0,gaussian,conjugate_r1,helix + coil,40.96939154557607
+28,2,1480.0,11.0,3.0,gaussian,conjugate_r2,Random coil,20.360749891687753
+28,2,1480.0,11.0,3.0,gaussian,conjugate_r2,alpha-helix,17.41798991929484
+28,2,1480.0,11.0,3.0,gaussian,conjugate_r2,beta-sheet,39.85821915937875
+28,2,1480.0,11.0,3.0,gaussian,conjugate_r2,"beta-sheet (antiparallel, high freq.)",6.5631084911906505
+28,2,1480.0,11.0,3.0,gaussian,conjugate_r2,beta-turn,15.799932538447994
+28,2,1480.0,11.0,3.0,gaussian,conjugate_r2,helix + coil,37.77873981098259
+28,2,1480.0,11.0,3.0,gaussian,conjugate_r3,Random coil,22.299138227101327
+28,2,1480.0,11.0,3.0,gaussian,conjugate_r3,alpha-helix,17.518908173442142
+28,2,1480.0,11.0,3.0,gaussian,conjugate_r3,beta-sheet,38.60491278207476
+28,2,1480.0,11.0,3.0,gaussian,conjugate_r3,"beta-sheet (antiparallel, high freq.)",6.734544631435288
+28,2,1480.0,11.0,3.0,gaussian,conjugate_r3,beta-turn,14.842496185946484
+28,2,1480.0,11.0,3.0,gaussian,conjugate_r3,helix + coil,39.818046400543466
+28,2,1480.0,11.0,3.0,gaussian,native_r1,Random coil,20.71724145128874
+28,2,1480.0,11.0,3.0,gaussian,native_r1,alpha-helix,24.59583598925653
+28,2,1480.0,11.0,3.0,gaussian,native_r1,beta-sheet,33.53189807746265
+28,2,1480.0,11.0,3.0,gaussian,native_r1,"beta-sheet (antiparallel, high freq.)",5.640784691711034
+28,2,1480.0,11.0,3.0,gaussian,native_r1,beta-turn,15.514239790281032
+28,2,1480.0,11.0,3.0,gaussian,native_r1,helix + coil,45.31307744054527
+28,2,1480.0,11.0,3.0,gaussian,native_r2,Random coil,20.409249420638357
+28,2,1480.0,11.0,3.0,gaussian,native_r2,alpha-helix,26.630889451665777
+28,2,1480.0,11.0,3.0,gaussian,native_r2,beta-sheet,32.79731485423719
+28,2,1480.0,11.0,3.0,gaussian,native_r2,"beta-sheet (antiparallel, high freq.)",5.596931160935078
+28,2,1480.0,11.0,3.0,gaussian,native_r2,beta-turn,14.565615112523606
+28,2,1480.0,11.0,3.0,gaussian,native_r2,helix + coil,47.040138872304134
+28,2,1480.0,11.0,3.0,gaussian,native_r3,Random coil,20.518047176442217
+28,2,1480.0,11.0,3.0,gaussian,native_r3,alpha-helix,25.69927177310939
+28,2,1480.0,11.0,3.0,gaussian,native_r3,beta-sheet,33.0149917560165
+28,2,1480.0,11.0,3.0,gaussian,native_r3,"beta-sheet (antiparallel, high freq.)",5.7004436108246965
+28,2,1480.0,11.0,3.0,gaussian,native_r3,beta-turn,15.067245683607187
+28,2,1480.0,11.0,3.0,gaussian,native_r3,helix + coil,46.21731894955161
+29,2,1480.0,11.0,3.0,pseudovoigt,conjugate_r1,Random coil,21.054763348517497
+29,2,1480.0,11.0,3.0,pseudovoigt,conjugate_r1,alpha-helix,18.308881951690026
+29,2,1480.0,11.0,3.0,pseudovoigt,conjugate_r1,beta-sheet,36.97707227649623
+29,2,1480.0,11.0,3.0,pseudovoigt,conjugate_r1,"beta-sheet (antiparallel, high freq.)",7.103211782338579
+29,2,1480.0,11.0,3.0,pseudovoigt,conjugate_r1,beta-turn,16.556070640957667
+29,2,1480.0,11.0,3.0,pseudovoigt,conjugate_r1,helix + coil,39.36364530020752
+29,2,1480.0,11.0,3.0,pseudovoigt,conjugate_r2,Random coil,19.54844592723335
+29,2,1480.0,11.0,3.0,pseudovoigt,conjugate_r2,alpha-helix,16.520789517221626
+29,2,1480.0,11.0,3.0,pseudovoigt,conjugate_r2,beta-sheet,40.72864600163492
+29,2,1480.0,11.0,3.0,pseudovoigt,conjugate_r2,"beta-sheet (antiparallel, high freq.)",6.495765509419715
+29,2,1480.0,11.0,3.0,pseudovoigt,conjugate_r2,beta-turn,16.706353044490395
+29,2,1480.0,11.0,3.0,pseudovoigt,conjugate_r2,helix + coil,36.069235444454975
+29,2,1480.0,11.0,3.0,pseudovoigt,conjugate_r3,Random coil,21.64977562574389
+29,2,1480.0,11.0,3.0,pseudovoigt,conjugate_r3,alpha-helix,16.45729664328685
+29,2,1480.0,11.0,3.0,pseudovoigt,conjugate_r3,beta-sheet,39.50369566315287
+29,2,1480.0,11.0,3.0,pseudovoigt,conjugate_r3,"beta-sheet (antiparallel, high freq.)",6.6911650027994645
+29,2,1480.0,11.0,3.0,pseudovoigt,conjugate_r3,beta-turn,15.69806706501694
+29,2,1480.0,11.0,3.0,pseudovoigt,conjugate_r3,helix + coil,38.10707226903074
+29,2,1480.0,11.0,3.0,pseudovoigt,native_r1,Random coil,20.105567036371667
+29,2,1480.0,11.0,3.0,pseudovoigt,native_r1,alpha-helix,23.74421406828954
+29,2,1480.0,11.0,3.0,pseudovoigt,native_r1,beta-sheet,34.53905138547097
+29,2,1480.0,11.0,3.0,pseudovoigt,native_r1,"beta-sheet (antiparallel, high freq.)",5.566119346733745
+29,2,1480.0,11.0,3.0,pseudovoigt,native_r1,beta-turn,16.045048163134066
+29,2,1480.0,11.0,3.0,pseudovoigt,native_r1,helix + coil,43.849781104661204
+29,2,1480.0,11.0,3.0,pseudovoigt,native_r2,Random coil,19.774950201400305
+29,2,1480.0,11.0,3.0,pseudovoigt,native_r2,alpha-helix,25.891678234573074
+29,2,1480.0,11.0,3.0,pseudovoigt,native_r2,beta-sheet,33.818604535624054
+29,2,1480.0,11.0,3.0,pseudovoigt,native_r2,"beta-sheet (antiparallel, high freq.)",5.532820963379715
+29,2,1480.0,11.0,3.0,pseudovoigt,native_r2,beta-turn,14.981946065022859
+29,2,1480.0,11.0,3.0,pseudovoigt,native_r2,helix + coil,45.66662843597338
+29,2,1480.0,11.0,3.0,pseudovoigt,native_r3,Random coil,19.891883198238308
+29,2,1480.0,11.0,3.0,pseudovoigt,native_r3,alpha-helix,24.886040107973514
+29,2,1480.0,11.0,3.0,pseudovoigt,native_r3,beta-sheet,33.90731319010433
+29,2,1480.0,11.0,3.0,pseudovoigt,native_r3,"beta-sheet (antiparallel, high freq.)",5.662147004952999
+29,2,1480.0,11.0,3.0,pseudovoigt,native_r3,beta-turn,15.652616498730826
+29,2,1480.0,11.0,3.0,pseudovoigt,native_r3,helix + coil,44.77792330621182
+30,2,1480.0,11.0,5.0,gaussian,conjugate_r1,Random coil,21.622353625617826
+30,2,1480.0,11.0,5.0,gaussian,conjugate_r1,alpha-helix,19.347037946985626
+30,2,1480.0,11.0,5.0,gaussian,conjugate_r1,beta-sheet,35.88861482158896
+30,2,1480.0,11.0,5.0,gaussian,conjugate_r1,"beta-sheet (antiparallel, high freq.)",7.241772943666167
+30,2,1480.0,11.0,5.0,gaussian,conjugate_r1,beta-turn,15.900220662141416
+30,2,1480.0,11.0,5.0,gaussian,conjugate_r1,helix + coil,40.969391572603456
+30,2,1480.0,11.0,5.0,gaussian,conjugate_r2,Random coil,20.36075005598067
+30,2,1480.0,11.0,5.0,gaussian,conjugate_r2,alpha-helix,17.417989785233214
+30,2,1480.0,11.0,5.0,gaussian,conjugate_r2,beta-sheet,39.858218931850345
+30,2,1480.0,11.0,5.0,gaussian,conjugate_r2,"beta-sheet (antiparallel, high freq.)",6.563108581441222
+30,2,1480.0,11.0,5.0,gaussian,conjugate_r2,beta-turn,15.799932645494554
+30,2,1480.0,11.0,5.0,gaussian,conjugate_r2,helix + coil,37.778739841213884
+30,2,1480.0,11.0,5.0,gaussian,conjugate_r3,Random coil,22.2991384095374
+30,2,1480.0,11.0,5.0,gaussian,conjugate_r3,alpha-helix,17.518908011313624
+30,2,1480.0,11.0,5.0,gaussian,conjugate_r3,beta-sheet,38.60491270599526
+30,2,1480.0,11.0,5.0,gaussian,conjugate_r3,"beta-sheet (antiparallel, high freq.)",6.734544663728819
+30,2,1480.0,11.0,5.0,gaussian,conjugate_r3,beta-turn,14.84249620942489
+30,2,1480.0,11.0,5.0,gaussian,conjugate_r3,helix + coil,39.81804642085102
+30,2,1480.0,11.0,5.0,gaussian,native_r1,Random coil,20.717241697266974
+30,2,1480.0,11.0,5.0,gaussian,native_r1,alpha-helix,24.59583588536735
+30,2,1480.0,11.0,5.0,gaussian,native_r1,beta-sheet,33.53189842427211
+30,2,1480.0,11.0,5.0,gaussian,native_r1,"beta-sheet (antiparallel, high freq.)",5.64078452829003
+30,2,1480.0,11.0,5.0,gaussian,native_r1,beta-turn,15.514239464803538
+30,2,1480.0,11.0,5.0,gaussian,native_r1,helix + coil,45.31307758263432
+30,2,1480.0,11.0,5.0,gaussian,native_r2,Random coil,20.409249602636528
+30,2,1480.0,11.0,5.0,gaussian,native_r2,alpha-helix,26.630889233620014
+30,2,1480.0,11.0,5.0,gaussian,native_r2,beta-sheet,32.79731466430591
+30,2,1480.0,11.0,5.0,gaussian,native_r2,"beta-sheet (antiparallel, high freq.)",5.5969312563552105
+30,2,1480.0,11.0,5.0,gaussian,native_r2,beta-turn,14.565615243082348
+30,2,1480.0,11.0,5.0,gaussian,native_r2,helix + coil,47.040138836256546
+30,2,1480.0,11.0,5.0,gaussian,native_r3,Random coil,20.518047377494103
+30,2,1480.0,11.0,5.0,gaussian,native_r3,alpha-helix,25.69927159779529
+30,2,1480.0,11.0,5.0,gaussian,native_r3,beta-sheet,33.01499171058351
+30,2,1480.0,11.0,5.0,gaussian,native_r3,"beta-sheet (antiparallel, high freq.)",5.700443632079664
+30,2,1480.0,11.0,5.0,gaussian,native_r3,beta-turn,15.067245682047435
+30,2,1480.0,11.0,5.0,gaussian,native_r3,helix + coil,46.21731897528939
+31,2,1480.0,11.0,5.0,pseudovoigt,conjugate_r1,Random coil,21.054763771610393
+31,2,1480.0,11.0,5.0,pseudovoigt,conjugate_r1,alpha-helix,18.308881089500243
+31,2,1480.0,11.0,5.0,pseudovoigt,conjugate_r1,beta-sheet,36.97707271545012
+31,2,1480.0,11.0,5.0,pseudovoigt,conjugate_r1,"beta-sheet (antiparallel, high freq.)",7.1032114988590545
+31,2,1480.0,11.0,5.0,pseudovoigt,conjugate_r1,beta-turn,16.556070924580208
+31,2,1480.0,11.0,5.0,pseudovoigt,conjugate_r1,helix + coil,39.363644861110636
+31,2,1480.0,11.0,5.0,pseudovoigt,conjugate_r2,Random coil,19.548446269848466
+31,2,1480.0,11.0,5.0,pseudovoigt,conjugate_r2,alpha-helix,16.520788726380474
+31,2,1480.0,11.0,5.0,pseudovoigt,conjugate_r2,beta-sheet,40.72864620109874
+31,2,1480.0,11.0,5.0,pseudovoigt,conjugate_r2,"beta-sheet (antiparallel, high freq.)",6.495765318739796
+31,2,1480.0,11.0,5.0,pseudovoigt,conjugate_r2,beta-turn,16.70635348393255
+31,2,1480.0,11.0,5.0,pseudovoigt,conjugate_r2,helix + coil,36.06923499622894
+31,2,1480.0,11.0,5.0,pseudovoigt,conjugate_r3,Random coil,21.64977600936677
+31,2,1480.0,11.0,5.0,pseudovoigt,conjugate_r3,alpha-helix,16.457295812005302
+31,2,1480.0,11.0,5.0,pseudovoigt,conjugate_r3,beta-sheet,39.503696016673935
+31,2,1480.0,11.0,5.0,pseudovoigt,conjugate_r3,"beta-sheet (antiparallel, high freq.)",6.691164770707947
+31,2,1480.0,11.0,5.0,pseudovoigt,conjugate_r3,beta-turn,15.698067391246026
+31,2,1480.0,11.0,5.0,pseudovoigt,conjugate_r3,helix + coil,38.107071821372074
+31,2,1480.0,11.0,5.0,pseudovoigt,native_r1,Random coil,20.10556753504961
+31,2,1480.0,11.0,5.0,pseudovoigt,native_r1,alpha-helix,23.74421316013016
+31,2,1480.0,11.0,5.0,pseudovoigt,native_r1,beta-sheet,34.53905165969479
+31,2,1480.0,11.0,5.0,pseudovoigt,native_r1,"beta-sheet (antiparallel, high freq.)",5.566119115839463
+31,2,1480.0,11.0,5.0,pseudovoigt,native_r1,beta-turn,16.045048529285992
+31,2,1480.0,11.0,5.0,pseudovoigt,native_r1,helix + coil,43.84978069517977
+31,2,1480.0,11.0,5.0,pseudovoigt,native_r2,Random coil,19.774950731911535
+31,2,1480.0,11.0,5.0,pseudovoigt,native_r2,alpha-helix,25.89167730292841
+31,2,1480.0,11.0,5.0,pseudovoigt,native_r2,beta-sheet,33.81860476466546
+31,2,1480.0,11.0,5.0,pseudovoigt,native_r2,"beta-sheet (antiparallel, high freq.)",5.532820750304469
+31,2,1480.0,11.0,5.0,pseudovoigt,native_r2,beta-turn,14.981946450190138
+31,2,1480.0,11.0,5.0,pseudovoigt,native_r2,helix + coil,45.666628034839945
+31,2,1480.0,11.0,5.0,pseudovoigt,native_r3,Random coil,19.891883705291878
+31,2,1480.0,11.0,5.0,pseudovoigt,native_r3,alpha-helix,24.886039183518513
+31,2,1480.0,11.0,5.0,pseudovoigt,native_r3,beta-sheet,33.90731340223138
+31,2,1480.0,11.0,5.0,pseudovoigt,native_r3,"beta-sheet (antiparallel, high freq.)",5.66214679917673
+31,2,1480.0,11.0,5.0,pseudovoigt,native_r3,beta-turn,15.6526169097815
+31,2,1480.0,11.0,5.0,pseudovoigt,native_r3,helix + coil,44.777922888810394
+32,2,1480.0,13.0,3.0,gaussian,conjugate_r1,Random coil,21.622354609198585
+32,2,1480.0,13.0,3.0,gaussian,conjugate_r1,alpha-helix,19.34703750016365
+32,2,1480.0,13.0,3.0,gaussian,conjugate_r1,beta-sheet,35.88861509679672
+32,2,1480.0,13.0,3.0,gaussian,conjugate_r1,"beta-sheet (antiparallel, high freq.)",7.241772533033466
+32,2,1480.0,13.0,3.0,gaussian,conjugate_r1,beta-turn,15.900220260807558
+32,2,1480.0,13.0,3.0,gaussian,conjugate_r1,helix + coil,40.96939210936223
+32,2,1480.0,13.0,3.0,gaussian,conjugate_r2,Random coil,20.360750979478798
+32,2,1480.0,13.0,3.0,gaussian,conjugate_r2,alpha-helix,17.417989301216757
+32,2,1480.0,13.0,3.0,gaussian,conjugate_r2,beta-sheet,39.858219801401894
+32,2,1480.0,13.0,3.0,gaussian,conjugate_r2,"beta-sheet (antiparallel, high freq.)",6.563107999429714
+32,2,1480.0,13.0,3.0,gaussian,conjugate_r2,beta-turn,15.799931918472844
+32,2,1480.0,13.0,3.0,gaussian,conjugate_r2,helix + coil,37.77874028069556
+32,2,1480.0,13.0,3.0,gaussian,conjugate_r3,Random coil,22.299139645377647
+32,2,1480.0,13.0,3.0,gaussian,conjugate_r3,alpha-helix,17.518907325862354
+32,2,1480.0,13.0,3.0,gaussian,conjugate_r3,beta-sheet,38.604914316991284
+32,2,1480.0,13.0,3.0,gaussian,conjugate_r3,"beta-sheet (antiparallel, high freq.)",6.734543744740161
+32,2,1480.0,13.0,3.0,gaussian,conjugate_r3,beta-turn,14.842494967028559
+32,2,1480.0,13.0,3.0,gaussian,conjugate_r3,helix + coil,39.81804697124
+32,2,1480.0,13.0,3.0,gaussian,native_r1,Random coil,20.717242655325858
+32,2,1480.0,13.0,3.0,gaussian,native_r1,alpha-helix,24.595835625309824
+32,2,1480.0,13.0,3.0,gaussian,native_r1,beta-sheet,33.53189868854974
+32,2,1480.0,13.0,3.0,gaussian,native_r1,"beta-sheet (antiparallel, high freq.)",5.640784040320113
+32,2,1480.0,13.0,3.0,gaussian,native_r1,beta-turn,15.51423899049447
+32,2,1480.0,13.0,3.0,gaussian,native_r1,helix + coil,45.31307828063568
+32,2,1480.0,13.0,3.0,gaussian,native_r2,Random coil,20.40925055256833
+32,2,1480.0,13.0,3.0,gaussian,native_r2,alpha-helix,26.630889095066063
+32,2,1480.0,13.0,3.0,gaussian,native_r2,beta-sheet,32.797315139608784
+32,2,1480.0,13.0,3.0,gaussian,native_r2,"beta-sheet (antiparallel, high freq.)",5.5969307573292735
+32,2,1480.0,13.0,3.0,gaussian,native_r2,beta-turn,14.565614455427568
+32,2,1480.0,13.0,3.0,gaussian,native_r2,helix + coil,47.04013964763439
+32,2,1480.0,13.0,3.0,gaussian,native_r3,Random coil,20.51804827887492
+32,2,1480.0,13.0,3.0,gaussian,native_r3,alpha-helix,25.699271336846333
+32,2,1480.0,13.0,3.0,gaussian,native_r3,beta-sheet,33.01499175443418
+32,2,1480.0,13.0,3.0,gaussian,native_r3,"beta-sheet (antiparallel, high freq.)",5.700443277873222
+32,2,1480.0,13.0,3.0,gaussian,native_r3,beta-turn,15.067245351971335
+32,2,1480.0,13.0,3.0,gaussian,native_r3,helix + coil,46.21731961572125
+33,2,1480.0,13.0,3.0,pseudovoigt,conjugate_r1,Random coil,21.05476263337263
+33,2,1480.0,13.0,3.0,pseudovoigt,conjugate_r1,alpha-helix,18.30888270059016
+33,2,1480.0,13.0,3.0,pseudovoigt,conjugate_r1,beta-sheet,36.977072527988966
+33,2,1480.0,13.0,3.0,pseudovoigt,conjugate_r1,"beta-sheet (antiparallel, high freq.)",7.1032118341374595
+33,2,1480.0,13.0,3.0,pseudovoigt,conjugate_r1,beta-turn,16.55607030391078
+33,2,1480.0,13.0,3.0,pseudovoigt,conjugate_r1,helix + coil,39.36364533396279
+33,2,1480.0,13.0,3.0,pseudovoigt,conjugate_r2,Random coil,19.548445218105023
+33,2,1480.0,13.0,3.0,pseudovoigt,conjugate_r2,alpha-helix,16.520790254599444
+33,2,1480.0,13.0,3.0,pseudovoigt,conjugate_r2,beta-sheet,40.72864606821678
+33,2,1480.0,13.0,3.0,pseudovoigt,conjugate_r2,"beta-sheet (antiparallel, high freq.)",6.495765631691085
+33,2,1480.0,13.0,3.0,pseudovoigt,conjugate_r2,beta-turn,16.706352827387676
+33,2,1480.0,13.0,3.0,pseudovoigt,conjugate_r2,helix + coil,36.06923547270446
+33,2,1480.0,13.0,3.0,pseudovoigt,conjugate_r3,Random coil,21.649774938864528
+33,2,1480.0,13.0,3.0,pseudovoigt,conjugate_r3,alpha-helix,16.457297352851185
+33,2,1480.0,13.0,3.0,pseudovoigt,conjugate_r3,beta-sheet,39.503696026886985
+33,2,1480.0,13.0,3.0,pseudovoigt,conjugate_r3,"beta-sheet (antiparallel, high freq.)",6.691165007843966
+33,2,1480.0,13.0,3.0,pseudovoigt,conjugate_r3,beta-turn,15.69806667355334
+33,2,1480.0,13.0,3.0,pseudovoigt,conjugate_r3,helix + coil,38.10707229171571
+33,2,1480.0,13.0,3.0,pseudovoigt,native_r1,Random coil,20.105566284555437
+33,2,1480.0,13.0,3.0,pseudovoigt,native_r1,alpha-helix,23.744214868208825
+33,2,1480.0,13.0,3.0,pseudovoigt,native_r1,beta-sheet,34.53905162161851
+33,2,1480.0,13.0,3.0,pseudovoigt,native_r1,"beta-sheet (antiparallel, high freq.)",5.5661193907186295
+33,2,1480.0,13.0,3.0,pseudovoigt,native_r1,beta-turn,16.045047834898593
+33,2,1480.0,13.0,3.0,pseudovoigt,native_r1,helix + coil,43.849781152764265
+33,2,1480.0,13.0,3.0,pseudovoigt,native_r2,Random coil,19.77494943841596
+33,2,1480.0,13.0,3.0,pseudovoigt,native_r2,alpha-helix,25.89167907043744
+33,2,1480.0,13.0,3.0,pseudovoigt,native_r2,beta-sheet,33.818604837761434
+33,2,1480.0,13.0,3.0,pseudovoigt,native_r2,"beta-sheet (antiparallel, high freq.)",5.532820978191485
+33,2,1480.0,13.0,3.0,pseudovoigt,native_r2,beta-turn,14.981945675193684
+33,2,1480.0,13.0,3.0,pseudovoigt,native_r2,helix + coil,45.6666285088534
+33,2,1480.0,13.0,3.0,pseudovoigt,native_r3,Random coil,19.891882464317707
+33,2,1480.0,13.0,3.0,pseudovoigt,native_r3,alpha-helix,24.886040951297968
+33,2,1480.0,13.0,3.0,pseudovoigt,native_r3,beta-sheet,33.907313595318925
+33,2,1480.0,13.0,3.0,pseudovoigt,native_r3,"beta-sheet (antiparallel, high freq.)",5.662146957599589
+33,2,1480.0,13.0,3.0,pseudovoigt,native_r3,beta-turn,15.652616031465802
+33,2,1480.0,13.0,3.0,pseudovoigt,native_r3,helix + coil,44.777923415615675
+34,2,1480.0,13.0,5.0,gaussian,conjugate_r1,Random coil,21.622354994211456
+34,2,1480.0,13.0,5.0,gaussian,conjugate_r1,alpha-helix,19.347036439951253
+34,2,1480.0,13.0,5.0,gaussian,conjugate_r1,beta-sheet,35.88861565308381
+34,2,1480.0,13.0,5.0,gaussian,conjugate_r1,"beta-sheet (antiparallel, high freq.)",7.241772315043558
+34,2,1480.0,13.0,5.0,gaussian,conjugate_r1,beta-turn,15.900220597709916
+34,2,1480.0,13.0,5.0,gaussian,conjugate_r1,helix + coil,40.96939143416271
+34,2,1480.0,13.0,5.0,gaussian,conjugate_r2,Random coil,20.360751340762683
+34,2,1480.0,13.0,5.0,gaussian,conjugate_r2,alpha-helix,17.417988300026906
+34,2,1480.0,13.0,5.0,gaussian,conjugate_r2,beta-sheet,39.85822027886187
+34,2,1480.0,13.0,5.0,gaussian,conjugate_r2,"beta-sheet (antiparallel, high freq.)",6.56310778209761
+34,2,1480.0,13.0,5.0,gaussian,conjugate_r2,beta-turn,15.799932298250935
+34,2,1480.0,13.0,5.0,gaussian,conjugate_r2,helix + coil,37.77873964078959
+34,2,1480.0,13.0,5.0,gaussian,conjugate_r3,Random coil,22.299140286551662
+34,2,1480.0,13.0,5.0,gaussian,conjugate_r3,alpha-helix,17.51890607570165
+34,2,1480.0,13.0,5.0,gaussian,conjugate_r3,beta-sheet,38.60491617369487
+34,2,1480.0,13.0,5.0,gaussian,conjugate_r3,"beta-sheet (antiparallel, high freq.)",6.734543095668641
+34,2,1480.0,13.0,5.0,gaussian,conjugate_r3,beta-turn,14.842494368383166
+34,2,1480.0,13.0,5.0,gaussian,conjugate_r3,helix + coil,39.81804636225331
+34,2,1480.0,13.0,5.0,gaussian,native_r1,Random coil,20.717243250817923
+34,2,1480.0,13.0,5.0,gaussian,native_r1,alpha-helix,24.59583454564982
+34,2,1480.0,13.0,5.0,gaussian,native_r1,beta-sheet,33.53189948836599
+34,2,1480.0,13.0,5.0,gaussian,native_r1,"beta-sheet (antiparallel, high freq.)",5.640783656266287
+34,2,1480.0,13.0,5.0,gaussian,native_r1,beta-turn,15.51423905889999
+34,2,1480.0,13.0,5.0,gaussian,native_r1,helix + coil,45.31307779646774
+34,2,1480.0,13.0,5.0,gaussian,native_r2,Random coil,20.409251142270254
+34,2,1480.0,13.0,5.0,gaussian,native_r2,alpha-helix,26.630887928880057
+34,2,1480.0,13.0,5.0,gaussian,native_r2,beta-sheet,32.797315607131274
+34,2,1480.0,13.0,5.0,gaussian,native_r2,"beta-sheet (antiparallel, high freq.)",5.596930536963901
+34,2,1480.0,13.0,5.0,gaussian,native_r2,beta-turn,14.565614784754487
+34,2,1480.0,13.0,5.0,gaussian,native_r2,helix + coil,47.04013907115031
+34,2,1480.0,13.0,5.0,gaussian,native_r3,Random coil,20.518048890408835
+34,2,1480.0,13.0,5.0,gaussian,native_r3,alpha-helix,25.699270220235842
+34,2,1480.0,13.0,5.0,gaussian,native_r3,beta-sheet,33.01499236367129
+34,2,1480.0,13.0,5.0,gaussian,native_r3,"beta-sheet (antiparallel, high freq.)",5.700442960789465
+34,2,1480.0,13.0,5.0,gaussian,native_r3,beta-turn,15.067245564894561
+34,2,1480.0,13.0,5.0,gaussian,native_r3,helix + coil,46.21731911064468
+35,2,1480.0,13.0,5.0,pseudovoigt,conjugate_r1,Random coil,21.05476409081041
+35,2,1480.0,13.0,5.0,pseudovoigt,conjugate_r1,alpha-helix,18.308881242520187
+35,2,1480.0,13.0,5.0,pseudovoigt,conjugate_r1,beta-sheet,36.97707204912586
+35,2,1480.0,13.0,5.0,pseudovoigt,conjugate_r1,"beta-sheet (antiparallel, high freq.)",7.10321171942661
+35,2,1480.0,13.0,5.0,pseudovoigt,conjugate_r1,beta-turn,16.556070898116932
+35,2,1480.0,13.0,5.0,pseudovoigt,conjugate_r1,helix + coil,39.363645333330595
+35,2,1480.0,13.0,5.0,pseudovoigt,conjugate_r2,Random coil,19.548446651402987
+35,2,1480.0,13.0,5.0,pseudovoigt,conjugate_r2,alpha-helix,16.520788832346746
+35,2,1480.0,13.0,5.0,pseudovoigt,conjugate_r2,beta-sheet,40.728645822759674
+35,2,1480.0,13.0,5.0,pseudovoigt,conjugate_r2,"beta-sheet (antiparallel, high freq.)",6.495765414717497
+35,2,1480.0,13.0,5.0,pseudovoigt,conjugate_r2,beta-turn,16.706353278773086
+35,2,1480.0,13.0,5.0,pseudovoigt,conjugate_r2,helix + coil,36.069235483749736
+35,2,1480.0,13.0,5.0,pseudovoigt,conjugate_r3,Random coil,21.649776355342503
+35,2,1480.0,13.0,5.0,pseudovoigt,conjugate_r3,alpha-helix,16.45729595277428
+35,2,1480.0,13.0,5.0,pseudovoigt,conjugate_r3,beta-sheet,39.50369536294924
+35,2,1480.0,13.0,5.0,pseudovoigt,conjugate_r3,"beta-sheet (antiparallel, high freq.)",6.691164967839437
+35,2,1480.0,13.0,5.0,pseudovoigt,conjugate_r3,beta-turn,15.698067361094536
+35,2,1480.0,13.0,5.0,pseudovoigt,conjugate_r3,helix + coil,38.107072308116784
+35,2,1480.0,13.0,5.0,pseudovoigt,native_r1,Random coil,20.1055678344781
+35,2,1480.0,13.0,5.0,pseudovoigt,native_r1,alpha-helix,23.744213306556453
+35,2,1480.0,13.0,5.0,pseudovoigt,native_r1,beta-sheet,34.53905119457779
+35,2,1480.0,13.0,5.0,pseudovoigt,native_r1,"beta-sheet (antiparallel, high freq.)",5.566119267307856
+35,2,1480.0,13.0,5.0,pseudovoigt,native_r1,beta-turn,16.0450483970798
+35,2,1480.0,13.0,5.0,pseudovoigt,native_r1,helix + coil,43.849781141034555
+35,2,1480.0,13.0,5.0,pseudovoigt,native_r2,Random coil,19.774951030937626
+35,2,1480.0,13.0,5.0,pseudovoigt,native_r2,alpha-helix,25.891677479223844
+35,2,1480.0,13.0,5.0,pseudovoigt,native_r2,beta-sheet,33.818604422588834
+35,2,1480.0,13.0,5.0,pseudovoigt,native_r2,"beta-sheet (antiparallel, high freq.)",5.5328208494454145
+35,2,1480.0,13.0,5.0,pseudovoigt,native_r2,beta-turn,14.981946217804284
+35,2,1480.0,13.0,5.0,pseudovoigt,native_r2,helix + coil,45.66662851016147
+35,2,1480.0,13.0,5.0,pseudovoigt,native_r3,Random coil,19.891883992558263
+35,2,1480.0,13.0,5.0,pseudovoigt,native_r3,alpha-helix,24.886039332251794
+35,2,1480.0,13.0,5.0,pseudovoigt,native_r3,beta-sheet,33.90731293617504
+35,2,1480.0,13.0,5.0,pseudovoigt,native_r3,"beta-sheet (antiparallel, high freq.)",5.662146958131973
+35,2,1480.0,13.0,5.0,pseudovoigt,native_r3,beta-turn,15.652616780882937
+35,2,1480.0,13.0,5.0,pseudovoigt,native_r3,helix + coil,44.77792332481006
+36,2,1500.0,9.0,3.0,gaussian,conjugate_r1,Random coil,21.65150344718521
+36,2,1500.0,9.0,3.0,gaussian,conjugate_r1,alpha-helix,19.321836541525716
+36,2,1500.0,9.0,3.0,gaussian,conjugate_r1,beta-sheet,35.858936058366915
+36,2,1500.0,9.0,3.0,gaussian,conjugate_r1,"beta-sheet (antiparallel, high freq.)",7.255968730704863
+36,2,1500.0,9.0,3.0,gaussian,conjugate_r1,beta-turn,15.911755222217291
+36,2,1500.0,9.0,3.0,gaussian,conjugate_r1,helix + coil,40.973339988710926
+36,2,1500.0,9.0,3.0,gaussian,conjugate_r2,Random coil,20.38817696371227
+36,2,1500.0,9.0,3.0,gaussian,conjugate_r2,alpha-helix,17.39813945162157
+36,2,1500.0,9.0,3.0,gaussian,conjugate_r2,beta-sheet,39.8139080650264
+36,2,1500.0,9.0,3.0,gaussian,conjugate_r2,"beta-sheet (antiparallel, high freq.)",6.581549307543982
+36,2,1500.0,9.0,3.0,gaussian,conjugate_r2,beta-turn,15.818226212095789
+36,2,1500.0,9.0,3.0,gaussian,conjugate_r2,helix + coil,37.78631641533384
+36,2,1500.0,9.0,3.0,gaussian,conjugate_r3,Random coil,22.33259983640417
+36,2,1500.0,9.0,3.0,gaussian,conjugate_r3,alpha-helix,17.48759195792287
+36,2,1500.0,9.0,3.0,gaussian,conjugate_r3,beta-sheet,38.60985623355679
+36,2,1500.0,9.0,3.0,gaussian,conjugate_r3,"beta-sheet (antiparallel, high freq.)",6.738500420785759
+36,2,1500.0,9.0,3.0,gaussian,conjugate_r3,beta-turn,14.831451551330405
+36,2,1500.0,9.0,3.0,gaussian,conjugate_r3,helix + coil,39.820191794327044
+36,2,1500.0,9.0,3.0,gaussian,native_r1,Random coil,20.74423149608015
+36,2,1500.0,9.0,3.0,gaussian,native_r1,alpha-helix,24.55994056238325
+36,2,1500.0,9.0,3.0,gaussian,native_r1,beta-sheet,33.461252832401215
+36,2,1500.0,9.0,3.0,gaussian,native_r1,"beta-sheet (antiparallel, high freq.)",5.67425600331395
+36,2,1500.0,9.0,3.0,gaussian,native_r1,beta-turn,15.560319105821435
+36,2,1500.0,9.0,3.0,gaussian,native_r1,helix + coil,45.3041720584634
+36,2,1500.0,9.0,3.0,gaussian,native_r2,Random coil,20.443526198748298
+36,2,1500.0,9.0,3.0,gaussian,native_r2,alpha-helix,26.596295387567448
+36,2,1500.0,9.0,3.0,gaussian,native_r2,beta-sheet,32.7687165066355
+36,2,1500.0,9.0,3.0,gaussian,native_r2,"beta-sheet (antiparallel, high freq.)",5.611973630143847
+36,2,1500.0,9.0,3.0,gaussian,native_r2,beta-turn,14.5794882769049
+36,2,1500.0,9.0,3.0,gaussian,native_r2,helix + coil,47.039821586315746
+36,2,1500.0,9.0,3.0,gaussian,native_r3,Random coil,20.548391380155806
+36,2,1500.0,9.0,3.0,gaussian,native_r3,alpha-helix,25.66101486557802
+36,2,1500.0,9.0,3.0,gaussian,native_r3,beta-sheet,32.95478070036753
+36,2,1500.0,9.0,3.0,gaussian,native_r3,"beta-sheet (antiparallel, high freq.)",5.729525318366024
+36,2,1500.0,9.0,3.0,gaussian,native_r3,beta-turn,15.106287735532618
+36,2,1500.0,9.0,3.0,gaussian,native_r3,helix + coil,46.20940624573383
+37,2,1500.0,9.0,3.0,pseudovoigt,conjugate_r1,Random coil,21.093051830267022
+37,2,1500.0,9.0,3.0,pseudovoigt,conjugate_r1,alpha-helix,18.289593362817932
+37,2,1500.0,9.0,3.0,pseudovoigt,conjugate_r1,beta-sheet,36.99558068482211
+37,2,1500.0,9.0,3.0,pseudovoigt,conjugate_r1,"beta-sheet (antiparallel, high freq.)",7.080951449602987
+37,2,1500.0,9.0,3.0,pseudovoigt,conjugate_r1,beta-turn,16.540822672489952
+37,2,1500.0,9.0,3.0,pseudovoigt,conjugate_r1,helix + coil,39.382645193084954
+37,2,1500.0,9.0,3.0,pseudovoigt,conjugate_r2,Random coil,19.579758044085708
+37,2,1500.0,9.0,3.0,pseudovoigt,conjugate_r2,alpha-helix,16.505090125705472
+37,2,1500.0,9.0,3.0,pseudovoigt,conjugate_r2,beta-sheet,40.729593982382006
+37,2,1500.0,9.0,3.0,pseudovoigt,conjugate_r2,"beta-sheet (antiparallel, high freq.)",6.481748153489159
+37,2,1500.0,9.0,3.0,pseudovoigt,conjugate_r2,beta-turn,16.70380969433766
+37,2,1500.0,9.0,3.0,pseudovoigt,conjugate_r2,helix + coil,36.08484816979118
+37,2,1500.0,9.0,3.0,pseudovoigt,conjugate_r3,Random coil,21.688164135431993
+37,2,1500.0,9.0,3.0,pseudovoigt,conjugate_r3,alpha-helix,16.426831631979688
+37,2,1500.0,9.0,3.0,pseudovoigt,conjugate_r3,beta-sheet,39.55462717792205
+37,2,1500.0,9.0,3.0,pseudovoigt,conjugate_r3,"beta-sheet (antiparallel, high freq.)",6.668532954966468
+37,2,1500.0,9.0,3.0,pseudovoigt,conjugate_r3,beta-turn,15.661844099699815
+37,2,1500.0,9.0,3.0,pseudovoigt,conjugate_r3,helix + coil,38.114995767411685
+37,2,1500.0,9.0,3.0,pseudovoigt,native_r1,Random coil,20.1307366419209
+37,2,1500.0,9.0,3.0,pseudovoigt,native_r1,alpha-helix,23.73025688355354
+37,2,1500.0,9.0,3.0,pseudovoigt,native_r1,beta-sheet,34.52310007253721
+37,2,1500.0,9.0,3.0,pseudovoigt,native_r1,"beta-sheet (antiparallel, high freq.)",5.562056012780117
+37,2,1500.0,9.0,3.0,pseudovoigt,native_r1,beta-turn,16.05385038920823
+37,2,1500.0,9.0,3.0,pseudovoigt,native_r1,helix + coil,43.86099352547444
+37,2,1500.0,9.0,3.0,pseudovoigt,native_r2,Random coil,19.806928979415986
+37,2,1500.0,9.0,3.0,pseudovoigt,native_r2,alpha-helix,25.875681382134292
+37,2,1500.0,9.0,3.0,pseudovoigt,native_r2,beta-sheet,33.81935891735308
+37,2,1500.0,9.0,3.0,pseudovoigt,native_r2,"beta-sheet (antiparallel, high freq.)",5.519794486388811
+37,2,1500.0,9.0,3.0,pseudovoigt,native_r2,beta-turn,14.978236234707833
+37,2,1500.0,9.0,3.0,pseudovoigt,native_r2,helix + coil,45.682610361550275
+37,2,1500.0,9.0,3.0,pseudovoigt,native_r3,Random coil,19.9198571780293
+37,2,1500.0,9.0,3.0,pseudovoigt,native_r3,alpha-helix,24.87494792327497
+37,2,1500.0,9.0,3.0,pseudovoigt,native_r3,beta-sheet,33.90943841749591
+37,2,1500.0,9.0,3.0,pseudovoigt,native_r3,"beta-sheet (antiparallel, high freq.)",5.6490078437898035
+37,2,1500.0,9.0,3.0,pseudovoigt,native_r3,beta-turn,15.646748637410006
+37,2,1500.0,9.0,3.0,pseudovoigt,native_r3,helix + coil,44.79480510130427
+38,2,1500.0,9.0,5.0,gaussian,conjugate_r1,Random coil,21.6514973019237
+38,2,1500.0,9.0,5.0,gaussian,conjugate_r1,alpha-helix,19.321843839656037
+38,2,1500.0,9.0,5.0,gaussian,conjugate_r1,beta-sheet,35.85893286820468
+38,2,1500.0,9.0,5.0,gaussian,conjugate_r1,"beta-sheet (antiparallel, high freq.)",7.255970880199508
+38,2,1500.0,9.0,5.0,gaussian,conjugate_r1,beta-turn,15.911755110016083
+38,2,1500.0,9.0,5.0,gaussian,conjugate_r1,helix + coil,40.97334114157974
+38,2,1500.0,9.0,5.0,gaussian,conjugate_r2,Random coil,20.38817111835248
+38,2,1500.0,9.0,5.0,gaussian,conjugate_r2,alpha-helix,17.39814649566141
+38,2,1500.0,9.0,5.0,gaussian,conjugate_r2,beta-sheet,39.81390395442976
+38,2,1500.0,9.0,5.0,gaussian,conjugate_r2,"beta-sheet (antiparallel, high freq.)",6.581551883462217
+38,2,1500.0,9.0,5.0,gaussian,conjugate_r2,beta-turn,15.818226548094115
+38,2,1500.0,9.0,5.0,gaussian,conjugate_r2,helix + coil,37.786317614013896
+38,2,1500.0,9.0,5.0,gaussian,conjugate_r3,Random coil,22.332591274603224
+38,2,1500.0,9.0,5.0,gaussian,conjugate_r3,alpha-helix,17.487601318358728
+38,2,1500.0,9.0,5.0,gaussian,conjugate_r3,beta-sheet,38.609840416122964
+38,2,1500.0,9.0,5.0,gaussian,conjugate_r3,"beta-sheet (antiparallel, high freq.)",6.738507127478963
+38,2,1500.0,9.0,5.0,gaussian,conjugate_r3,beta-turn,14.83145986343611
+38,2,1500.0,9.0,5.0,gaussian,conjugate_r3,helix + coil,39.82019259296195
+38,2,1500.0,9.0,5.0,gaussian,native_r1,Random coil,20.744224499254926
+38,2,1500.0,9.0,5.0,gaussian,native_r1,alpha-helix,24.559947738702967
+38,2,1500.0,9.0,5.0,gaussian,native_r1,beta-sheet,33.461249908596656
+38,2,1500.0,9.0,5.0,gaussian,native_r1,"beta-sheet (antiparallel, high freq.)",5.674258443606293
+38,2,1500.0,9.0,5.0,gaussian,native_r1,beta-turn,15.560319409839144
+38,2,1500.0,9.0,5.0,gaussian,native_r1,helix + coil,45.30417223795789
+38,2,1500.0,9.0,5.0,gaussian,native_r2,Random coil,20.443519115689448
+38,2,1500.0,9.0,5.0,gaussian,native_r2,alpha-helix,26.59630262512352
+38,2,1500.0,9.0,5.0,gaussian,native_r2,beta-sheet,32.76871423538218
+38,2,1500.0,9.0,5.0,gaussian,native_r2,"beta-sheet (antiparallel, high freq.)",5.611975665969134
+38,2,1500.0,9.0,5.0,gaussian,native_r2,beta-turn,14.579488357835722
+38,2,1500.0,9.0,5.0,gaussian,native_r2,helix + coil,47.03982174081297
+38,2,1500.0,9.0,5.0,gaussian,native_r3,Random coil,20.54838429689257
+38,2,1500.0,9.0,5.0,gaussian,native_r3,alpha-helix,25.66102209025677
+38,2,1500.0,9.0,5.0,gaussian,native_r3,beta-sheet,32.95477848736947
+38,2,1500.0,9.0,5.0,gaussian,native_r3,"beta-sheet (antiparallel, high freq.)",5.729527557280237
+38,2,1500.0,9.0,5.0,gaussian,native_r3,beta-turn,15.106287568200955
+38,2,1500.0,9.0,5.0,gaussian,native_r3,helix + coil,46.20940638714934
+39,2,1500.0,9.0,5.0,pseudovoigt,conjugate_r1,Random coil,21.09305108001745
+39,2,1500.0,9.0,5.0,pseudovoigt,conjugate_r1,alpha-helix,18.289593881056287
+39,2,1500.0,9.0,5.0,pseudovoigt,conjugate_r1,beta-sheet,36.995580947950906
+39,2,1500.0,9.0,5.0,pseudovoigt,conjugate_r1,"beta-sheet (antiparallel, high freq.)",7.080951511042844
+39,2,1500.0,9.0,5.0,pseudovoigt,conjugate_r1,beta-turn,16.540822579932495
+39,2,1500.0,9.0,5.0,pseudovoigt,conjugate_r1,helix + coil,39.38264496107374
+39,2,1500.0,9.0,5.0,pseudovoigt,conjugate_r2,Random coil,19.579757313303226
+39,2,1500.0,9.0,5.0,pseudovoigt,conjugate_r2,alpha-helix,16.50509063022045
+39,2,1500.0,9.0,5.0,pseudovoigt,conjugate_r2,beta-sheet,40.729594101373316
+39,2,1500.0,9.0,5.0,pseudovoigt,conjugate_r2,"beta-sheet (antiparallel, high freq.)",6.4817482692303034
+39,2,1500.0,9.0,5.0,pseudovoigt,conjugate_r2,beta-turn,16.70380968587272
+39,2,1500.0,9.0,5.0,pseudovoigt,conjugate_r2,helix + coil,36.08484794352368
+39,2,1500.0,9.0,5.0,pseudovoigt,conjugate_r3,Random coil,21.68816335130384
+39,2,1500.0,9.0,5.0,pseudovoigt,conjugate_r3,alpha-helix,16.42683239810205
+39,2,1500.0,9.0,5.0,pseudovoigt,conjugate_r3,beta-sheet,39.554626664412865
+39,2,1500.0,9.0,5.0,pseudovoigt,conjugate_r3,"beta-sheet (antiparallel, high freq.)",6.668533072423643
+39,2,1500.0,9.0,5.0,pseudovoigt,conjugate_r3,beta-turn,15.66184451375761
+39,2,1500.0,9.0,5.0,pseudovoigt,conjugate_r3,helix + coil,38.11499574940589
+39,2,1500.0,9.0,5.0,pseudovoigt,native_r1,Random coil,20.130735885977966
+39,2,1500.0,9.0,5.0,pseudovoigt,native_r1,alpha-helix,23.730257425145997
+39,2,1500.0,9.0,5.0,pseudovoigt,native_r1,beta-sheet,34.523100420497315
+39,2,1500.0,9.0,5.0,pseudovoigt,native_r1,"beta-sheet (antiparallel, high freq.)",5.562056021142624
+39,2,1500.0,9.0,5.0,pseudovoigt,native_r1,beta-turn,16.053850247236106
+39,2,1500.0,9.0,5.0,pseudovoigt,native_r1,helix + coil,43.86099331112396
+39,2,1500.0,9.0,5.0,pseudovoigt,native_r2,Random coil,19.806928220207638
+39,2,1500.0,9.0,5.0,pseudovoigt,native_r2,alpha-helix,25.875681942641666
+39,2,1500.0,9.0,5.0,pseudovoigt,native_r2,beta-sheet,33.81935931558193
+39,2,1500.0,9.0,5.0,pseudovoigt,native_r2,"beta-sheet (antiparallel, high freq.)",5.519794466196664
+39,2,1500.0,9.0,5.0,pseudovoigt,native_r2,beta-turn,14.978236055372124
+39,2,1500.0,9.0,5.0,pseudovoigt,native_r2,helix + coil,45.6826101628493
+39,2,1500.0,9.0,5.0,pseudovoigt,native_r3,Random coil,19.919856392403357
+39,2,1500.0,9.0,5.0,pseudovoigt,native_r3,alpha-helix,24.87494843700619
+39,2,1500.0,9.0,5.0,pseudovoigt,native_r3,beta-sheet,33.909438604081345
+39,2,1500.0,9.0,5.0,pseudovoigt,native_r3,"beta-sheet (antiparallel, high freq.)",5.649007940167142
+39,2,1500.0,9.0,5.0,pseudovoigt,native_r3,beta-turn,15.646748626341974
+39,2,1500.0,9.0,5.0,pseudovoigt,native_r3,helix + coil,44.79480482940954
+40,2,1500.0,11.0,3.0,gaussian,conjugate_r1,Random coil,21.65148696174578
+40,2,1500.0,11.0,3.0,gaussian,conjugate_r1,alpha-helix,19.321855344259063
+40,2,1500.0,11.0,3.0,gaussian,conjugate_r1,beta-sheet,35.85892908131397
+40,2,1500.0,11.0,3.0,gaussian,conjugate_r1,"beta-sheet (antiparallel, high freq.)",7.255973923736612
+40,2,1500.0,11.0,3.0,gaussian,conjugate_r1,beta-turn,15.911754688944585
+40,2,1500.0,11.0,3.0,gaussian,conjugate_r1,helix + coil,40.97334230600484
+40,2,1500.0,11.0,3.0,gaussian,conjugate_r2,Random coil,20.388161349372147
+40,2,1500.0,11.0,3.0,gaussian,conjugate_r2,alpha-helix,17.39815749864577
+40,2,1500.0,11.0,3.0,gaussian,conjugate_r2,beta-sheet,39.813899371446695
+40,2,1500.0,11.0,3.0,gaussian,conjugate_r2,"beta-sheet (antiparallel, high freq.)",6.581555274531633
+40,2,1500.0,11.0,3.0,gaussian,conjugate_r2,beta-turn,15.81822650600377
+40,2,1500.0,11.0,3.0,gaussian,conjugate_r2,helix + coil,37.78631884801791
+40,2,1500.0,11.0,3.0,gaussian,conjugate_r3,Random coil,22.332577557870074
+40,2,1500.0,11.0,3.0,gaussian,conjugate_r3,alpha-helix,17.487615698733496
+40,2,1500.0,11.0,3.0,gaussian,conjugate_r3,beta-sheet,38.60981869133407
+40,2,1500.0,11.0,3.0,gaussian,conjugate_r3,"beta-sheet (antiparallel, high freq.)",6.738516676308331
+40,2,1500.0,11.0,3.0,gaussian,conjugate_r3,beta-turn,14.831471375754015
+40,2,1500.0,11.0,3.0,gaussian,conjugate_r3,helix + coil,39.820193256603574
+40,2,1500.0,11.0,3.0,gaussian,native_r1,Random coil,20.744212843361513
+40,2,1500.0,11.0,3.0,gaussian,native_r1,alpha-helix,24.559959077840233
+40,2,1500.0,11.0,3.0,gaussian,native_r1,beta-sheet,33.46124607949076
+40,2,1500.0,11.0,3.0,gaussian,native_r1,"beta-sheet (antiparallel, high freq.)",5.674262106791842
+40,2,1500.0,11.0,3.0,gaussian,native_r1,beta-turn,15.560319892515649
+40,2,1500.0,11.0,3.0,gaussian,native_r1,helix + coil,45.30417192120174
+40,2,1500.0,11.0,3.0,gaussian,native_r2,Random coil,20.443507522927046
+40,2,1500.0,11.0,3.0,gaussian,native_r2,alpha-helix,26.59631446417557
+40,2,1500.0,11.0,3.0,gaussian,native_r2,beta-sheet,32.76871310466489
+40,2,1500.0,11.0,3.0,gaussian,native_r2,"beta-sheet (antiparallel, high freq.)",5.611977922199998
+40,2,1500.0,11.0,3.0,gaussian,native_r2,beta-turn,14.579486986032483
+40,2,1500.0,11.0,3.0,gaussian,native_r2,helix + coil,47.03982198710261
+40,2,1500.0,11.0,3.0,gaussian,native_r3,Random coil,20.548372611789258
+40,2,1500.0,11.0,3.0,gaussian,native_r3,alpha-helix,25.661033570894393
+40,2,1500.0,11.0,3.0,gaussian,native_r3,beta-sheet,32.954776187669914
+40,2,1500.0,11.0,3.0,gaussian,native_r3,"beta-sheet (antiparallel, high freq.)",5.729530607257683
+40,2,1500.0,11.0,3.0,gaussian,native_r3,beta-turn,15.106287022388734
+40,2,1500.0,11.0,3.0,gaussian,native_r3,helix + coil,46.20940618268365
+41,2,1500.0,11.0,3.0,pseudovoigt,conjugate_r1,Random coil,21.09305301677443
+41,2,1500.0,11.0,3.0,pseudovoigt,conjugate_r1,alpha-helix,18.289592379548328
+41,2,1500.0,11.0,3.0,pseudovoigt,conjugate_r1,beta-sheet,36.99558042310258
+41,2,1500.0,11.0,3.0,pseudovoigt,conjugate_r1,"beta-sheet (antiparallel, high freq.)",7.080951461902379
+41,2,1500.0,11.0,3.0,pseudovoigt,conjugate_r1,beta-turn,16.540822718672285
+41,2,1500.0,11.0,3.0,pseudovoigt,conjugate_r1,helix + coil,39.38264539632276
+41,2,1500.0,11.0,3.0,pseudovoigt,conjugate_r2,Random coil,19.579759214860356
+41,2,1500.0,11.0,3.0,pseudovoigt,conjugate_r2,alpha-helix,16.505089165573
+41,2,1500.0,11.0,3.0,pseudovoigt,conjugate_r2,beta-sheet,40.7295939271606
+41,2,1500.0,11.0,3.0,pseudovoigt,conjugate_r2,"beta-sheet (antiparallel, high freq.)",6.481748078995731
+41,2,1500.0,11.0,3.0,pseudovoigt,conjugate_r2,beta-turn,16.703809613410314
+41,2,1500.0,11.0,3.0,pseudovoigt,conjugate_r2,helix + coil,36.08484838043336
+41,2,1500.0,11.0,3.0,pseudovoigt,conjugate_r3,Random coil,21.6881653314839
+41,2,1500.0,11.0,3.0,pseudovoigt,conjugate_r3,alpha-helix,16.42683032442705
+41,2,1500.0,11.0,3.0,pseudovoigt,conjugate_r3,beta-sheet,39.554627944887216
+41,2,1500.0,11.0,3.0,pseudovoigt,conjugate_r3,"beta-sheet (antiparallel, high freq.)",6.6685329095661094
+41,2,1500.0,11.0,3.0,pseudovoigt,conjugate_r3,beta-turn,15.661843489635718
+41,2,1500.0,11.0,3.0,pseudovoigt,conjugate_r3,helix + coil,38.11499565591095
+41,2,1500.0,11.0,3.0,pseudovoigt,native_r1,Random coil,20.13073796603295
+41,2,1500.0,11.0,3.0,pseudovoigt,native_r1,alpha-helix,23.730255821872635
+41,2,1500.0,11.0,3.0,pseudovoigt,native_r1,beta-sheet,34.52309992741205
+41,2,1500.0,11.0,3.0,pseudovoigt,native_r1,"beta-sheet (antiparallel, high freq.)",5.562055952503534
+41,2,1500.0,11.0,3.0,pseudovoigt,native_r1,beta-turn,16.05385033217883
+41,2,1500.0,11.0,3.0,pseudovoigt,native_r1,helix + coil,43.860993787905585
+41,2,1500.0,11.0,3.0,pseudovoigt,native_r2,Random coil,19.80693028092236
+41,2,1500.0,11.0,3.0,pseudovoigt,native_r2,alpha-helix,25.87568024557154
+41,2,1500.0,11.0,3.0,pseudovoigt,native_r2,beta-sheet,33.819358429844556
+41,2,1500.0,11.0,3.0,pseudovoigt,native_r2,"beta-sheet (antiparallel, high freq.)",5.519794585547172
+41,2,1500.0,11.0,3.0,pseudovoigt,native_r2,beta-turn,14.978236458114369
+41,2,1500.0,11.0,3.0,pseudovoigt,native_r2,helix + coil,45.6826105264939
+41,2,1500.0,11.0,3.0,pseudovoigt,native_r3,Random coil,19.91985848462459
+41,2,1500.0,11.0,3.0,pseudovoigt,native_r3,alpha-helix,24.874946818506633
+41,2,1500.0,11.0,3.0,pseudovoigt,native_r3,beta-sheet,33.90943806984959
+41,2,1500.0,11.0,3.0,pseudovoigt,native_r3,"beta-sheet (antiparallel, high freq.)",5.649007886548854
+41,2,1500.0,11.0,3.0,pseudovoigt,native_r3,beta-turn,15.64674874047032
+41,2,1500.0,11.0,3.0,pseudovoigt,native_r3,helix + coil,44.79480530313123
+42,2,1500.0,11.0,5.0,gaussian,conjugate_r1,Random coil,21.651486942946214
+42,2,1500.0,11.0,5.0,gaussian,conjugate_r1,alpha-helix,19.32185547095909
+42,2,1500.0,11.0,5.0,gaussian,conjugate_r1,beta-sheet,35.85892897791736
+42,2,1500.0,11.0,5.0,gaussian,conjugate_r1,"beta-sheet (antiparallel, high freq.)",7.255973984397372
+42,2,1500.0,11.0,5.0,gaussian,conjugate_r1,beta-turn,15.911754623779968
+42,2,1500.0,11.0,5.0,gaussian,conjugate_r1,helix + coil,40.9733424139053
+42,2,1500.0,11.0,5.0,gaussian,conjugate_r2,Random coil,20.388161306700667
+42,2,1500.0,11.0,5.0,gaussian,conjugate_r2,alpha-helix,17.39815765937933
+42,2,1500.0,11.0,5.0,gaussian,conjugate_r2,beta-sheet,39.81389901614533
+42,2,1500.0,11.0,5.0,gaussian,conjugate_r2,"beta-sheet (antiparallel, high freq.)",6.581555423868188
+42,2,1500.0,11.0,5.0,gaussian,conjugate_r2,beta-turn,15.818226593906475
+42,2,1500.0,11.0,5.0,gaussian,conjugate_r2,helix + coil,37.786318966079996
+42,2,1500.0,11.0,5.0,gaussian,conjugate_r3,Random coil,22.332577564192388
+42,2,1500.0,11.0,5.0,gaussian,conjugate_r3,alpha-helix,17.48761580395723
+42,2,1500.0,11.0,5.0,gaussian,conjugate_r3,beta-sheet,38.60981867275941
+42,2,1500.0,11.0,5.0,gaussian,conjugate_r3,"beta-sheet (antiparallel, high freq.)",6.73851670071318
+42,2,1500.0,11.0,5.0,gaussian,conjugate_r3,beta-turn,14.831471258377803
+42,2,1500.0,11.0,5.0,gaussian,conjugate_r3,helix + coil,39.82019336814962
+42,2,1500.0,11.0,5.0,gaussian,native_r1,Random coil,20.74421278657153
+42,2,1500.0,11.0,5.0,gaussian,native_r1,alpha-helix,24.559959188836896
+42,2,1500.0,11.0,5.0,gaussian,native_r1,beta-sheet,33.461245784407915
+42,2,1500.0,11.0,5.0,gaussian,native_r1,"beta-sheet (antiparallel, high freq.)",5.674262244605969
+42,2,1500.0,11.0,5.0,gaussian,native_r1,beta-turn,15.560319995577686
+42,2,1500.0,11.0,5.0,gaussian,native_r1,helix + coil,45.30417197540842
+42,2,1500.0,11.0,5.0,gaussian,native_r2,Random coil,20.44350748279755
+42,2,1500.0,11.0,5.0,gaussian,native_r2,alpha-helix,26.59631458625834
+42,2,1500.0,11.0,5.0,gaussian,native_r2,beta-sheet,32.768712970650164
+42,2,1500.0,11.0,5.0,gaussian,native_r2,"beta-sheet (antiparallel, high freq.)",5.61197800112951
+42,2,1500.0,11.0,5.0,gaussian,native_r2,beta-turn,14.579486959164427
+42,2,1500.0,11.0,5.0,gaussian,native_r2,helix + coil,47.03982206905589
+42,2,1500.0,11.0,5.0,gaussian,native_r3,Random coil,20.548372564112288
+42,2,1500.0,11.0,5.0,gaussian,native_r3,alpha-helix,25.66103368423906
+42,2,1500.0,11.0,5.0,gaussian,native_r3,beta-sheet,32.954775992690635
+42,2,1500.0,11.0,5.0,gaussian,native_r3,"beta-sheet (antiparallel, high freq.)",5.729530712057082
+42,2,1500.0,11.0,5.0,gaussian,native_r3,beta-turn,15.10628704690094
+42,2,1500.0,11.0,5.0,gaussian,native_r3,helix + coil,46.20940624835135
+43,2,1500.0,11.0,5.0,pseudovoigt,conjugate_r1,Random coil,21.093062802404667
+43,2,1500.0,11.0,5.0,pseudovoigt,conjugate_r1,alpha-helix,18.289584078480722
+43,2,1500.0,11.0,5.0,pseudovoigt,conjugate_r1,beta-sheet,36.99557980698029
+43,2,1500.0,11.0,5.0,pseudovoigt,conjugate_r1,"beta-sheet (antiparallel, high freq.)",7.080950855319801
+43,2,1500.0,11.0,5.0,pseudovoigt,conjugate_r1,beta-turn,16.540822456814517
+43,2,1500.0,11.0,5.0,pseudovoigt,conjugate_r1,helix + coil,39.38264688088539
+43,2,1500.0,11.0,5.0,pseudovoigt,conjugate_r2,Random coil,19.579768406087315
+43,2,1500.0,11.0,5.0,pseudovoigt,conjugate_r2,alpha-helix,16.505081305176585
+43,2,1500.0,11.0,5.0,pseudovoigt,conjugate_r2,beta-sheet,40.72959341067341
+43,2,1500.0,11.0,5.0,pseudovoigt,conjugate_r2,"beta-sheet (antiparallel, high freq.)",6.48174749520202
+43,2,1500.0,11.0,5.0,pseudovoigt,conjugate_r2,beta-turn,16.703809382860683
+43,2,1500.0,11.0,5.0,pseudovoigt,conjugate_r2,helix + coil,36.0848497112639
+43,2,1500.0,11.0,5.0,pseudovoigt,conjugate_r3,Random coil,21.688174936427554
+43,2,1500.0,11.0,5.0,pseudovoigt,conjugate_r3,alpha-helix,16.42681898384564
+43,2,1500.0,11.0,5.0,pseudovoigt,conjugate_r3,beta-sheet,39.554635448285154
+43,2,1500.0,11.0,5.0,pseudovoigt,conjugate_r3,"beta-sheet (antiparallel, high freq.)",6.668532552376866
+43,2,1500.0,11.0,5.0,pseudovoigt,conjugate_r3,beta-turn,15.661838079064772
+43,2,1500.0,11.0,5.0,pseudovoigt,conjugate_r3,helix + coil,38.11499392027319
+43,2,1500.0,11.0,5.0,pseudovoigt,native_r1,Random coil,20.130748782314658
+43,2,1500.0,11.0,5.0,pseudovoigt,native_r1,alpha-helix,23.730246770104262
+43,2,1500.0,11.0,5.0,pseudovoigt,native_r1,beta-sheet,34.523098354005825
+43,2,1500.0,11.0,5.0,pseudovoigt,native_r1,"beta-sheet (antiparallel, high freq.)",5.562055589535057
+43,2,1500.0,11.0,5.0,pseudovoigt,native_r1,beta-turn,16.053850504040195
+43,2,1500.0,11.0,5.0,pseudovoigt,native_r1,helix + coil,43.86099555241892
+43,2,1500.0,11.0,5.0,pseudovoigt,native_r2,Random coil,19.806941528776655
+43,2,1500.0,11.0,5.0,pseudovoigt,native_r2,alpha-helix,25.875670897268858
+43,2,1500.0,11.0,5.0,pseudovoigt,native_r2,beta-sheet,33.81935696352318
+43,2,1500.0,11.0,5.0,pseudovoigt,native_r2,"beta-sheet (antiparallel, high freq.)",5.5197941731816575
+43,2,1500.0,11.0,5.0,pseudovoigt,native_r2,beta-turn,14.978236437249649
+43,2,1500.0,11.0,5.0,pseudovoigt,native_r2,helix + coil,45.68261242604551
+43,2,1500.0,11.0,5.0,pseudovoigt,native_r3,Random coil,19.919869472579517
+43,2,1500.0,11.0,5.0,pseudovoigt,native_r3,alpha-helix,24.8749376176975
+43,2,1500.0,11.0,5.0,pseudovoigt,native_r3,beta-sheet,33.90943644106601
+43,2,1500.0,11.0,5.0,pseudovoigt,native_r3,"beta-sheet (antiparallel, high freq.)",5.64900755196605
+43,2,1500.0,11.0,5.0,pseudovoigt,native_r3,beta-turn,15.646748916690921
+43,2,1500.0,11.0,5.0,pseudovoigt,native_r3,helix + coil,44.79480709027702
+44,2,1500.0,13.0,3.0,gaussian,conjugate_r1,Random coil,21.65148650692174
+44,2,1500.0,13.0,3.0,gaussian,conjugate_r1,alpha-helix,19.321855762790587
+44,2,1500.0,13.0,3.0,gaussian,conjugate_r1,beta-sheet,35.858928530926676
+44,2,1500.0,13.0,3.0,gaussian,conjugate_r1,"beta-sheet (antiparallel, high freq.)",7.255974191084012
+44,2,1500.0,13.0,3.0,gaussian,conjugate_r1,beta-turn,15.911755008276971
+44,2,1500.0,13.0,3.0,gaussian,conjugate_r1,helix + coil,40.973342269712326
+44,2,1500.0,13.0,3.0,gaussian,conjugate_r2,Random coil,20.38816094364682
+44,2,1500.0,13.0,3.0,gaussian,conjugate_r2,alpha-helix,17.398157869045342
+44,2,1500.0,13.0,3.0,gaussian,conjugate_r2,beta-sheet,39.813898998942996
+44,2,1500.0,13.0,3.0,gaussian,conjugate_r2,"beta-sheet (antiparallel, high freq.)",6.581555521289983
+44,2,1500.0,13.0,3.0,gaussian,conjugate_r2,beta-turn,15.818226667074851
+44,2,1500.0,13.0,3.0,gaussian,conjugate_r2,helix + coil,37.78631881269216
+44,2,1500.0,13.0,3.0,gaussian,conjugate_r3,Random coil,22.332577059487072
+44,2,1500.0,13.0,3.0,gaussian,conjugate_r3,alpha-helix,17.48761614155147
+44,2,1500.0,13.0,3.0,gaussian,conjugate_r3,beta-sheet,38.60981801920053
+44,2,1500.0,13.0,3.0,gaussian,conjugate_r3,"beta-sheet (antiparallel, high freq.)",6.738517023855702
+44,2,1500.0,13.0,3.0,gaussian,conjugate_r3,beta-turn,14.831471755905223
+44,2,1500.0,13.0,3.0,gaussian,conjugate_r3,helix + coil,39.82019320103854
+44,2,1500.0,13.0,3.0,gaussian,native_r1,Random coil,20.744212393570148
+44,2,1500.0,13.0,3.0,gaussian,native_r1,alpha-helix,24.559959400999336
+44,2,1500.0,13.0,3.0,gaussian,native_r1,beta-sheet,33.46124585374202
+44,2,1500.0,13.0,3.0,gaussian,native_r1,"beta-sheet (antiparallel, high freq.)",5.674262320959937
+44,2,1500.0,13.0,3.0,gaussian,native_r1,beta-turn,15.560320030728557
+44,2,1500.0,13.0,3.0,gaussian,native_r1,helix + coil,45.304171794569484
+44,2,1500.0,13.0,3.0,gaussian,native_r2,Random coil,20.4435070765417
+44,2,1500.0,13.0,3.0,gaussian,native_r2,alpha-helix,26.596314763396787
+44,2,1500.0,13.0,3.0,gaussian,native_r2,beta-sheet,32.76871288192029
+44,2,1500.0,13.0,3.0,gaussian,native_r2,"beta-sheet (antiparallel, high freq.)",5.611978119126292
+44,2,1500.0,13.0,3.0,gaussian,native_r2,beta-turn,14.57948715901493
+44,2,1500.0,13.0,3.0,gaussian,native_r2,helix + coil,47.03982183993848
+44,2,1500.0,13.0,3.0,gaussian,native_r3,Random coil,20.548372160336374
+44,2,1500.0,13.0,3.0,gaussian,native_r3,alpha-helix,25.66103387828845
+44,2,1500.0,13.0,3.0,gaussian,native_r3,beta-sheet,32.95477598594602
+44,2,1500.0,13.0,3.0,gaussian,native_r3,"beta-sheet (antiparallel, high freq.)",5.729530819632197
+44,2,1500.0,13.0,3.0,gaussian,native_r3,beta-turn,15.106287155796968
+44,2,1500.0,13.0,3.0,gaussian,native_r3,helix + coil,46.20940603862482
+45,2,1500.0,13.0,3.0,pseudovoigt,conjugate_r1,Random coil,21.093052461295095
+45,2,1500.0,13.0,3.0,pseudovoigt,conjugate_r1,alpha-helix,18.289592409687103
+45,2,1500.0,13.0,3.0,pseudovoigt,conjugate_r1,beta-sheet,36.995580966958904
+45,2,1500.0,13.0,3.0,pseudovoigt,conjugate_r1,"beta-sheet (antiparallel, high freq.)",7.080951389726621
+45,2,1500.0,13.0,3.0,pseudovoigt,conjugate_r1,beta-turn,16.540822772332287
+45,2,1500.0,13.0,3.0,pseudovoigt,conjugate_r1,helix + coil,39.3826448709822
+45,2,1500.0,13.0,3.0,pseudovoigt,conjugate_r2,Random coil,19.579758630835446
+45,2,1500.0,13.0,3.0,pseudovoigt,conjugate_r2,alpha-helix,16.50508922324525
+45,2,1500.0,13.0,3.0,pseudovoigt,conjugate_r2,beta-sheet,40.72959435933133
+45,2,1500.0,13.0,3.0,pseudovoigt,conjugate_r2,"beta-sheet (antiparallel, high freq.)",6.481748058453167
+45,2,1500.0,13.0,3.0,pseudovoigt,conjugate_r2,beta-turn,16.7038097281348
+45,2,1500.0,13.0,3.0,pseudovoigt,conjugate_r2,helix + coil,36.08484785408069
+45,2,1500.0,13.0,3.0,pseudovoigt,conjugate_r3,Random coil,21.688164729416002
+45,2,1500.0,13.0,3.0,pseudovoigt,conjugate_r3,alpha-helix,16.426830437537973
+45,2,1500.0,13.0,3.0,pseudovoigt,conjugate_r3,beta-sheet,39.554628220488986
+45,2,1500.0,13.0,3.0,pseudovoigt,conjugate_r3,"beta-sheet (antiparallel, high freq.)",6.668532899331282
+45,2,1500.0,13.0,3.0,pseudovoigt,conjugate_r3,beta-turn,15.661843713225757
+45,2,1500.0,13.0,3.0,pseudovoigt,conjugate_r3,helix + coil,38.114995166953975
+45,2,1500.0,13.0,3.0,pseudovoigt,native_r1,Random coil,20.130737475218954
+45,2,1500.0,13.0,3.0,pseudovoigt,native_r1,alpha-helix,23.730255815103032
+45,2,1500.0,13.0,3.0,pseudovoigt,native_r1,beta-sheet,34.523100417820736
+45,2,1500.0,13.0,3.0,pseudovoigt,native_r1,"beta-sheet (antiparallel, high freq.)",5.562055882820913
+45,2,1500.0,13.0,3.0,pseudovoigt,native_r1,beta-turn,16.05385040903638
+45,2,1500.0,13.0,3.0,pseudovoigt,native_r1,helix + coil,43.860993290321986
+45,2,1500.0,13.0,3.0,pseudovoigt,native_r2,Random coil,19.80692985036896
+45,2,1500.0,13.0,3.0,pseudovoigt,native_r2,alpha-helix,25.87568027375927
+45,2,1500.0,13.0,3.0,pseudovoigt,native_r2,beta-sheet,33.81935919342395
+45,2,1500.0,13.0,3.0,pseudovoigt,native_r2,"beta-sheet (antiparallel, high freq.)",5.519794392681286
+45,2,1500.0,13.0,3.0,pseudovoigt,native_r2,beta-turn,14.978236289766553
+45,2,1500.0,13.0,3.0,pseudovoigt,native_r2,helix + coil,45.68261012412823
+45,2,1500.0,13.0,3.0,pseudovoigt,native_r3,Random coil,19.91985800776213
+45,2,1500.0,13.0,3.0,pseudovoigt,native_r3,alpha-helix,24.874946825342693
+45,2,1500.0,13.0,3.0,pseudovoigt,native_r3,beta-sheet,33.90943862196366
+45,2,1500.0,13.0,3.0,pseudovoigt,native_r3,"beta-sheet (antiparallel, high freq.)",5.649007785604392
+45,2,1500.0,13.0,3.0,pseudovoigt,native_r3,beta-turn,15.646748759327114
+45,2,1500.0,13.0,3.0,pseudovoigt,native_r3,helix + coil,44.79480483310482
+46,2,1500.0,13.0,5.0,gaussian,conjugate_r1,Random coil,21.65148701447634
+46,2,1500.0,13.0,5.0,gaussian,conjugate_r1,alpha-helix,19.3218553215384
+46,2,1500.0,13.0,5.0,gaussian,conjugate_r1,beta-sheet,35.85892874099596
+46,2,1500.0,13.0,5.0,gaussian,conjugate_r1,"beta-sheet (antiparallel, high freq.)",7.255974112265052
+46,2,1500.0,13.0,5.0,gaussian,conjugate_r1,beta-turn,15.911754810724267
+46,2,1500.0,13.0,5.0,gaussian,conjugate_r1,helix + coil,40.97334233601474
+46,2,1500.0,13.0,5.0,gaussian,conjugate_r2,Random coil,20.38816132528722
+46,2,1500.0,13.0,5.0,gaussian,conjugate_r2,alpha-helix,17.398157584014772
+46,2,1500.0,13.0,5.0,gaussian,conjugate_r2,beta-sheet,39.81389837811022
+46,2,1500.0,13.0,5.0,gaussian,conjugate_r2,"beta-sheet (antiparallel, high freq.)",6.581555700096366
+46,2,1500.0,13.0,5.0,gaussian,conjugate_r2,beta-turn,15.818227012491429
+46,2,1500.0,13.0,5.0,gaussian,conjugate_r2,helix + coil,37.786318909302
+46,2,1500.0,13.0,5.0,gaussian,conjugate_r3,Random coil,22.33257764661755
+46,2,1500.0,13.0,5.0,gaussian,conjugate_r3,alpha-helix,17.487615633708735
+46,2,1500.0,13.0,5.0,gaussian,conjugate_r3,beta-sheet,38.60981862376197
+46,2,1500.0,13.0,5.0,gaussian,conjugate_r3,"beta-sheet (antiparallel, high freq.)",6.73851678025834
+46,2,1500.0,13.0,5.0,gaussian,conjugate_r3,beta-turn,14.831471315653411
+46,2,1500.0,13.0,5.0,gaussian,conjugate_r3,helix + coil,39.820193280326286
+46,2,1500.0,13.0,5.0,gaussian,native_r1,Random coil,20.744212892677965
+46,2,1500.0,13.0,5.0,gaussian,native_r1,alpha-helix,24.559958968266013
+46,2,1500.0,13.0,5.0,gaussian,native_r1,beta-sheet,33.46124563519509
+46,2,1500.0,13.0,5.0,gaussian,native_r1,"beta-sheet (antiparallel, high freq.)",5.67426235888132
+46,2,1500.0,13.0,5.0,gaussian,native_r1,beta-turn,15.560320144979617
+46,2,1500.0,13.0,5.0,gaussian,native_r1,helix + coil,45.30417186094398
+46,2,1500.0,13.0,5.0,gaussian,native_r2,Random coil,20.4435075671872
+46,2,1500.0,13.0,5.0,gaussian,native_r2,alpha-helix,26.5963142503774
+46,2,1500.0,13.0,5.0,gaussian,native_r2,beta-sheet,32.76871241194671
+46,2,1500.0,13.0,5.0,gaussian,native_r2,"beta-sheet (antiparallel, high freq.)",5.611978267447574
+46,2,1500.0,13.0,5.0,gaussian,native_r2,beta-turn,14.579487503041122
+46,2,1500.0,13.0,5.0,gaussian,native_r2,helix + coil,47.0398218175646
+46,2,1500.0,13.0,5.0,gaussian,native_r3,Random coil,20.548372680283656
+46,2,1500.0,13.0,5.0,gaussian,native_r3,alpha-helix,25.661033465592734
+46,2,1500.0,13.0,5.0,gaussian,native_r3,beta-sheet,32.9547759115809
+46,2,1500.0,13.0,5.0,gaussian,native_r3,"beta-sheet (antiparallel, high freq.)",5.729530805649962
+46,2,1500.0,13.0,5.0,gaussian,native_r3,beta-turn,15.106287136892746
+46,2,1500.0,13.0,5.0,gaussian,native_r3,helix + coil,46.209406145876386
+47,2,1500.0,13.0,5.0,pseudovoigt,conjugate_r1,Random coil,21.093052017619364
+47,2,1500.0,13.0,5.0,pseudovoigt,conjugate_r1,alpha-helix,18.289593150653154
+47,2,1500.0,13.0,5.0,pseudovoigt,conjugate_r1,beta-sheet,36.995580697437354
+47,2,1500.0,13.0,5.0,pseudovoigt,conjugate_r1,"beta-sheet (antiparallel, high freq.)",7.0809515156754275
+47,2,1500.0,13.0,5.0,pseudovoigt,conjugate_r1,beta-turn,16.54082261861471
+47,2,1500.0,13.0,5.0,pseudovoigt,conjugate_r1,helix + coil,39.38264516827252
+47,2,1500.0,13.0,5.0,pseudovoigt,conjugate_r2,Random coil,19.579758240725294
+47,2,1500.0,13.0,5.0,pseudovoigt,conjugate_r2,alpha-helix,16.505089915247876
+47,2,1500.0,13.0,5.0,pseudovoigt,conjugate_r2,beta-sheet,40.72959412611246
+47,2,1500.0,13.0,5.0,pseudovoigt,conjugate_r2,"beta-sheet (antiparallel, high freq.)",6.48174815863165
+47,2,1500.0,13.0,5.0,pseudovoigt,conjugate_r2,beta-turn,16.70380955928271
+47,2,1500.0,13.0,5.0,pseudovoigt,conjugate_r2,helix + coil,36.08484815597317
+47,2,1500.0,13.0,5.0,pseudovoigt,conjugate_r3,Random coil,21.688164325248884
+47,2,1500.0,13.0,5.0,pseudovoigt,conjugate_r3,alpha-helix,16.426831316527757
+47,2,1500.0,13.0,5.0,pseudovoigt,conjugate_r3,beta-sheet,39.55462758556433
+47,2,1500.0,13.0,5.0,pseudovoigt,conjugate_r3,"beta-sheet (antiparallel, high freq.)",6.6685329672246985
+47,2,1500.0,13.0,5.0,pseudovoigt,conjugate_r3,beta-turn,15.661843805434327
+47,2,1500.0,13.0,5.0,pseudovoigt,conjugate_r3,helix + coil,38.114995641776645
+47,2,1500.0,13.0,5.0,pseudovoigt,native_r1,Random coil,20.1307368921462
+47,2,1500.0,13.0,5.0,pseudovoigt,native_r1,alpha-helix,23.73025665027118
+47,2,1500.0,13.0,5.0,pseudovoigt,native_r1,beta-sheet,34.52310020654207
+47,2,1500.0,13.0,5.0,pseudovoigt,native_r1,"beta-sheet (antiparallel, high freq.)",5.562056005185108
+47,2,1500.0,13.0,5.0,pseudovoigt,native_r1,beta-turn,16.05385024585544
+47,2,1500.0,13.0,5.0,pseudovoigt,native_r1,helix + coil,43.860993542417376
+47,2,1500.0,13.0,5.0,pseudovoigt,native_r2,Random coil,19.80692920201802
+47,2,1500.0,13.0,5.0,pseudovoigt,native_r2,alpha-helix,25.875681111667653
+47,2,1500.0,13.0,5.0,pseudovoigt,native_r2,beta-sheet,33.81935884633994
+47,2,1500.0,13.0,5.0,pseudovoigt,native_r2,"beta-sheet (antiparallel, high freq.)",5.5197945783798685
+47,2,1500.0,13.0,5.0,pseudovoigt,native_r2,beta-turn,14.978236261594537
+47,2,1500.0,13.0,5.0,pseudovoigt,native_r2,helix + coil,45.68261031368567
+47,2,1500.0,13.0,5.0,pseudovoigt,native_r3,Random coil,19.919857414305387
+47,2,1500.0,13.0,5.0,pseudovoigt,native_r3,alpha-helix,24.874947672725774
+47,2,1500.0,13.0,5.0,pseudovoigt,native_r3,beta-sheet,33.909438429768464
+47,2,1500.0,13.0,5.0,pseudovoigt,native_r3,"beta-sheet (antiparallel, high freq.)",5.649007890536911
+47,2,1500.0,13.0,5.0,pseudovoigt,native_r3,beta-turn,15.64674859266346
+47,2,1500.0,13.0,5.0,pseudovoigt,native_r3,helix + coil,44.794805087031165

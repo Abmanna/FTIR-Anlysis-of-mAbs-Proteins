@@ -1,0 +1,7 @@
+file,group,replicate,sample,protein_conc_mg_ml,date,notes
+native_1.csv,native,1,SRP native,2.0,2026-10-20,
+native_2.csv,native,2,SRP native,2.0,2026-10-20,
+native_3.csv,native,3,SRP native,2.0,2026-10-21,
+conj_1.csv,conjugate,1,SRP conjugate,2.0,2026-10-20,
+conj_2.csv,conjugate,2,SRP conjugate,2.0,2026-10-20,
+conj_3.csv,conjugate,3,SRP conjugate,2.0,2026-10-21,

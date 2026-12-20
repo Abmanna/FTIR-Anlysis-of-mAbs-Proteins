@@ -1,0 +1,7 @@
+structure,baseline_order,wide_min,sg_window_cm,center_tol,shape
+Random coil,0.13,0.07,0.0,0.0,0.66
+alpha-helix,0.11,0.07,0.0,0.0,0.89
+beta-sheet,0.61,0.23,0.0,0.0,1.6
+"beta-sheet (antiparallel, high freq.)",0.22,0.11,0.0,0.0,0.33
+beta-turn,0.34,0.12,0.0,0.0,0.28
+helix + coil,0.09,0.04,0.0,0.0,1.55

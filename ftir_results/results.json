@@ -1,0 +1,12 @@
+{
+  "DEMO": {
+    "percent": {
+      "Random coil": 17.036,
+      "alpha-helix": 26.999,
+      "beta-sheet": 36.596,
+      "beta-sheet (antiparallel, high freq.)": 4.286,
+      "beta-turn": 15.084
+    },
+    "R2": 0.9992861553962282
+  }
+}
